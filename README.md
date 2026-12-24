@@ -115,7 +115,7 @@ If you like our work and would like to support us, we appreciate any donation.
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
-- (skvarel) Added a zoom factor for the VIS page, including a separate value for each named tablet
+- (skvarel) First public release
 
 ### 0.0.1
 - (skvarel) Initial release
