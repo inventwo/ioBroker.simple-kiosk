@@ -9,8 +9,9 @@ preview = ROOT / "icon-preview.png"
 circle_preview = ROOT / "icon-preview-circle.png"
 
 BG = (0, 0, 0, 255)
-# Adaptive icons are cropped by the launcher. Keep the drawing inside the safe zone.
-SAFE_RATIO = 0.66
+# Adaptive icons are cropped by the launcher. A square frame must fit inside the
+# circular safe zone, so keep the drawing well below the 66% viewport.
+SAFE_RATIO = 0.48
 
 source = Image.open(icon_path).convert("RGBA")
 

@@ -10,7 +10,8 @@ alwaysApply: false
 
 - `admin/jsonConfig.json` — UI definition
 - `admin/i18n/*.json` — translations
-- Adapter icon: `admin/simple-kiosk.png`
+- Adapter icon: `admin/kiosk.png`
+- README logo: `admin/simple-kiosk.png`
 
 ## jsonConfig guidelines
 

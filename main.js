@@ -51,7 +51,9 @@ class SimpleKiosk extends utils.Adapter {
 		try {
 			await this.ensureStates();
 			await this.loadDiscoveredTablets();
-			this.subscribeStates(['url', 'screensaverTimeout', 'hint', 'hintColor', 'register', 'tablets.*']);
+			// Array patterns are not prefixed with the instance namespace, so subscribe to all own states.
+			this.subscribeStates('*');
+			await this.ingestCurrentRegister();
 			await this.refreshKioskSettings(true);
 			this.scheduleRefresh();
 		} catch (error) {
@@ -226,6 +228,24 @@ class SimpleKiosk extends utils.Adapter {
 	async loadDiscoveredTablets() {
 		const state = await this.getStateAsync('info.discovered');
 		this.discoveredIds = parseDiscoveredTablets(state && state.val);
+	}
+
+	/**
+	 * Reads the current register state because subscriptions only deliver changes.
+	 */
+	async ingestCurrentRegister() {
+		const state = await this.getStateAsync('register');
+		if (state && !isEmptyValue(state.val)) {
+			await this.rememberTablet(state.val);
+		}
+	}
+
+	/**
+	 * Reloads discovered tablet IDs from the adapter states.
+	 */
+	async refreshDiscoveredTablets() {
+		await this.loadDiscoveredTablets();
+		await this.ingestCurrentRegister();
 	}
 
 	/**
@@ -504,6 +524,18 @@ class SimpleKiosk extends utils.Adapter {
 			return;
 		}
 		if (obj.command === 'getTablets') {
+			void this.answerGetTablets(obj);
+		}
+	}
+
+	/**
+	 * Returns discovered tablets for the instance settings.
+	 *
+	 * @param {ioBroker.Message} obj - Message object
+	 */
+	async answerGetTablets(obj) {
+		try {
+			await this.refreshDiscoveredTablets();
 			const tablets = mergeTabletConfig(this.config.tablets, this.discoveredIds, {
 				url: this.config.url,
 				screensaverTimeout: this.config.screensaverTimeout,
@@ -525,6 +557,9 @@ class SimpleKiosk extends utils.Adapter {
 				},
 				obj.callback,
 			);
+		} catch (error) {
+			this.log.error(`Could not load tablets: ${error.message}`);
+			this.sendTo(obj.from, obj.command, { error: error.message }, obj.callback);
 		}
 	}
 

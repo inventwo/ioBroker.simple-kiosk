@@ -25,6 +25,8 @@ android/.idea/
 android/*.iml
 android/icon-preview.png
 android/icon-preview-circle.png
+android/icon-preview-adaptive.png
+android/icon-preview-adaptive-circle.png
 
 # i18n intermediate files
 admin/i18n/flat.txt

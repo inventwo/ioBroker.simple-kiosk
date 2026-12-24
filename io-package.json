@@ -57,9 +57,9 @@
 			"license": "MIT"
 		},
 		"platform": "Javascript/Node.js",
-		"icon": "simple-kiosk.png",
+		"icon": "kiosk.png",
 		"enabled": true,
-		"extIcon": "https://raw.githubusercontent.com/inventwo/ioBroker.simple-kiosk/main/admin/simple-kiosk.png",
+		"extIcon": "https://raw.githubusercontent.com/inventwo/ioBroker.simple-kiosk/main/admin/kiosk.png",
 		"readme": "https://github.com/inventwo/ioBroker.simple-kiosk/blob/main/README.md",
 		"loglevel": "info",
 		"tier": 3,
