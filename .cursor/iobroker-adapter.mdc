@@ -9,10 +9,9 @@ inventwo Simple Kiosk adapter. The Android app **Simple Kiosk** shows ioBroker V
 
 ## Current phase
 
-- Work **only in this local folder**. Do not push, publish, tag, or change `https://github.com/inventwo/ioBroker.kiosk-browser`.
-- That existing repo stays the APK and JavaScript project. It is not this adapter.
-- This adapter gets its own later repo `inventwo/ioBroker.simple-kiosk`. Do not create, rename, or fill that repo until the user asks.
-- GitHub and npm come later, and only when the user asks.
+- The adapter repository is `https://github.com/inventwo/ioBroker.simple-kiosk`.
+- Do not publish to npm, create tags, or add the adapter to ioBroker latest/stable unless the user explicitly asks.
+- Do not change `https://github.com/inventwo/ioBroker.kiosk-browser`. That repo stays the older APK and JavaScript project.
 - `_backup/simple-kiosk.js` is the source that should become the adapter logic. Do not delete it.
 
 ## Stack

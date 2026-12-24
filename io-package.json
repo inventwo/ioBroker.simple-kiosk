@@ -58,7 +58,7 @@
 		},
 		"platform": "Javascript/Node.js",
 		"icon": "kiosk.png",
-		"enabled": true,
+		"enabled": false,
 		"extIcon": "https://raw.githubusercontent.com/inventwo/ioBroker.simple-kiosk/main/admin/kiosk.png",
 		"readme": "https://github.com/inventwo/ioBroker.simple-kiosk/blob/main/README.md",
 		"loglevel": "info",
