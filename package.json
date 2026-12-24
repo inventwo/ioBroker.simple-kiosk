@@ -52,6 +52,7 @@
     "admin{,/!(src)/**}/!(tsconfig|tsconfig.*|.eslintrc).{json,json5}",
     "admin{,/!(src)/**}/*.{html,css,png,svg,jpg,js}",
     "apk/",
+    "docs/",
     "lib/",
     "www/",
     "io-package.json",
@@ -59,6 +60,7 @@
     "main.js"
   ],
   "scripts": {
+    "release": "release-script",
     "release-patch": "release-script patch --yes",
     "release-minor": "release-script minor --yes",
     "release-major": "release-script major --yes",

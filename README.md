@@ -30,9 +30,10 @@ The VIS URL is **not** stored in the APK. After setup, the tablet reads URL, scr
 
 VIS and simple-api should be reachable in the local network without login. The tablet app currently expects HTTP and no authentication.
 
-## Installation
+## Detailed documentation
 
-Install **simple-kiosk** in ioBroker Admin. After the adapter is published, it can also be installed with `iobroker add simple-kiosk`. New instances are disabled and must be started after installation.
+- 🇺🇸 [Documentation](./docs/en/README.md)
+- 🇩🇪 [Dokumentation](./docs/de/README.md)
 
 ## Requirements
 
@@ -110,6 +111,8 @@ If you like our work and would like to support us, we appreciate any donation.
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Added detailed English and German documentation
 
 ### 0.0.1
 - (skvarel) Initial release
