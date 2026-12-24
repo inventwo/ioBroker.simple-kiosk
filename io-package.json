@@ -90,6 +90,7 @@
 		"url": "",
 		"hostOverride": "",
 		"screensaverTimeout": 120,
+		"zoom": 100,
 		"hint": "",
 		"hintColor": "#FFFFFF",
 		"tablets": []
@@ -156,6 +157,22 @@
 				"min": 10,
 				"max": 3600,
 				"def": 120
+			},
+			"native": {}
+		},
+		{
+			"_id": "zoom",
+			"type": "state",
+			"common": {
+				"name": "Zoom",
+				"type": "number",
+				"role": "level",
+				"read": true,
+				"write": true,
+				"unit": "%",
+				"min": 50,
+				"max": 200,
+				"def": 100
 			},
 			"native": {}
 		},

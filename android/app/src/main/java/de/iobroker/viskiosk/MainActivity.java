@@ -54,6 +54,7 @@ public class MainActivity extends Activity {
 
         setupWebView();
         screensaver.setHint(Prefs.hint(this), Prefs.hintColor(this));
+        applyZoom();
         loadVis();
         resetIdleTimer();
 
@@ -179,6 +180,9 @@ public class MainActivity extends Activity {
                 if (!pageFailed) {
                     errorView.setVisibility(View.GONE);
                     handler.removeCallbacks(retryRunnable);
+                    applyZoom();
+                    handler.postDelayed(MainActivity.this::applyZoom, 500);
+                    handler.postDelayed(MainActivity.this::applyZoom, 1500);
                 }
             }
 
@@ -191,18 +195,36 @@ public class MainActivity extends Activity {
         });
     }
 
-    private void applyRemoteConfig(String url, int timeoutSec, String hint, String hintColor) {
+    private void applyRemoteConfig(String url, int timeoutSec, int zoom, String hint, String hintColor) {
         String previousUrl = Prefs.url(this);
         int previousTimeout = Prefs.timeoutSec(this);
-        Prefs.save(this, url, timeoutSec, hint, hintColor);
+        Prefs.save(this, url, timeoutSec, zoom, hint, hintColor);
         screensaver.setHint(hint, hintColor);
 
         if (!url.equals(previousUrl) || loadedUrl == null || !url.equals(loadedUrl)) {
             loadVis();
+        } else {
+            applyZoom();
         }
         if (timeoutSec != previousTimeout && !screensaver.isRunning()) {
             resetIdleTimer();
         }
+    }
+
+    private void applyZoom() {
+        if (webView == null || pageFailed) {
+            return;
+        }
+        String currentUrl = webView.getUrl();
+        if (currentUrl == null || currentUrl.isEmpty() || "about:blank".equals(currentUrl)) {
+            return;
+        }
+        float factor = Prefs.zoom(this) / 100f;
+        String script = "(function(){var z='" + factor + "';"
+                + "if(document.documentElement){document.documentElement.style.zoom=z;}"
+                + "if(document.body){document.body.style.zoom=z;}"
+                + "})();";
+        webView.evaluateJavascript(script, null);
     }
 
     private void loadVis() {

@@ -94,6 +94,7 @@ Um die Verbindung später zu ändern, tippe **siebenmal** in die obere linke Eck
 | VIS-URL | Leer lassen, um vis-2 oder vis automatisch zu öffnen. Eine vollständige Adresse eintragen, wenn das Tablet eine bestimmte VIS-Ansicht öffnen soll. |
 | Host überschreiben | Leer lassen, um die erkannte LAN-Adresse zu verwenden. Eine IP eintragen, wenn die automatische Adresse falsch ist. |
 | Screensaver nach Sekunden | Sekunden ohne Berührung, bis die Uhr erscheint. Standard: 120. Erlaubt: 10 bis 3600. |
+| Zoom | Skaliert die VIS-Seite. Standard: 100. Erlaubt: 50 bis 200. Einen kleineren Wert nehmen, wenn Teile der Seite abgeschnitten sind. Einen größeren Wert nehmen, wenn alles zu klein wirkt. |
 | Hinweis im Screensaver | Optionaler Text unter Uhrzeit und Datum. |
 | Farbe Hinweistext | Farbe dieses Textes, zum Beispiel `#FFFFFF`. |
 
@@ -119,13 +120,14 @@ Das reicht, wenn alle Tablets dieselbe VIS-Seite und denselben Screensaver zeige
 ### Jedes Tablet bekommt eigene Einstellungen
 
 1. Einen Namen wie `Haus` oder `Garten` eintragen.
-2. VIS-URL, Timeout, Hinweis und Hinweisfarbe für diese Zeile setzen.
+2. VIS-URL, Timeout, Zoom, Hinweis und Hinweisfarbe für diese Zeile setzen.
 3. Instanzeinstellungen speichern.
 
 Der Adapter legt dann einen eigenen Kanal an, zum Beispiel:
 
 - `simple-kiosk.0.tablets.<tablet-id>.url`
 - `simple-kiosk.0.tablets.<tablet-id>.screensaverTimeout`
+- `simple-kiosk.0.tablets.<tablet-id>.zoom`
 - `simple-kiosk.0.tablets.<tablet-id>.hint`
 - `simple-kiosk.0.tablets.<tablet-id>.hintColor`
 
@@ -155,6 +157,7 @@ Wenn du den Namen löschst und erneut speicherst, verwendet das Tablet wieder di
 | --- | --- |
 | `simple-kiosk.0.url` | VIS-Adresse für Tablets ohne eigenen Namen |
 | `simple-kiosk.0.screensaverTimeout` | Standard-Wartezeit des Screensavers in Sekunden |
+| `simple-kiosk.0.zoom` | Standard-Zoom der VIS-Seite in Prozent |
 | `simple-kiosk.0.hint` | Standard-Hinweis im Screensaver |
 | `simple-kiosk.0.hintColor` | Standardfarbe des Hinweises |
 | `simple-kiosk.0.host` | Adresse, die auf dem Tablet eingetragen wird |
@@ -164,7 +167,9 @@ Wenn du den Namen löschst und erneut speicherst, verwendet das Tablet wieder di
 | `simple-kiosk.0.register` | Letzte Anmeldenachricht eines Tablets |
 | `simple-kiosk.0.assignments` | Welche Tablet-ID welchen Namen hat |
 
-Standard-URL, Timeout, Hinweis und Hinweisfarbe kannst du auch in der Objektansicht ändern. Für den Einstieg sind die Instanzeinstellungen einfacher.
+Standard-URL, Timeout, Zoom, Hinweis und Hinweisfarbe kannst du auch in der Objektansicht ändern. Für den Einstieg sind die Instanzeinstellungen einfacher.
+
+Der Zoom wirkt nur mit der aktuellen Simple-Kiosk-App. Nach einem Adapter-Update die neue APK auf dem Tablet installieren.
 
 ## Wenn etwas nicht klappt
 
@@ -202,3 +207,10 @@ Standard-URL, Timeout, Hinweis und Hinweisfarbe kannst du auch in der Objektansi
 **Die Verbindungsdaten auf dem Tablet sind falsch**
 
 Siebenmal in die obere linke Ecke tippen und Host sowie Port neu eintragen.
+
+**Die VIS-Seite ist zu groß oder zu klein**
+
+- Instanzeinstellungen öffnen und **Zoom** ändern.
+- Bei einem benannten Tablet den Zoom in dieser Tablet-Zeile ändern.
+- Etwa 5 Sekunden warten.
+- Wenn sich nichts ändert, die aktuelle `Simple-Kiosk.apk` auf dem Tablet installieren.

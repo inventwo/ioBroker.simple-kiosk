@@ -7,6 +7,9 @@ import android.provider.Settings;
 
 final class Prefs {
     static final int DEFAULT_TIMEOUT_SEC = 120;
+    static final int DEFAULT_ZOOM = 100;
+    static final int MIN_ZOOM = 50;
+    static final int MAX_ZOOM = 200;
     static final int DEFAULT_API_PORT = 8087;
     static final String DEFAULT_HINT_COLOR = "#FFFFFF";
 
@@ -15,6 +18,7 @@ final class Prefs {
     private static final String KEY_API_PORT = "api_port";
     private static final String KEY_URL = "url";
     private static final String KEY_TIMEOUT = "timeout_sec";
+    private static final String KEY_ZOOM = "zoom";
     private static final String KEY_HINT = "hint";
     private static final String KEY_HINT_COLOR = "hint_color";
     private static final String KEY_DEVICE_ID = "device_id";
@@ -79,6 +83,20 @@ final class Prefs {
         return value;
     }
 
+    static int zoom(Context context) {
+        return clampZoom(prefs(context).getInt(KEY_ZOOM, DEFAULT_ZOOM));
+    }
+
+    static int clampZoom(int value) {
+        if (value < MIN_ZOOM) {
+            return MIN_ZOOM;
+        }
+        if (value > MAX_ZOOM) {
+            return MAX_ZOOM;
+        }
+        return value;
+    }
+
     static String hint(Context context) {
         String value = prefs(context).getString(KEY_HINT, "");
         return value == null ? "" : value;
@@ -99,10 +117,11 @@ final class Prefs {
                 .apply();
     }
 
-    static void save(Context context, String url, int timeoutSec, String hint, String hintColor) {
+    static void save(Context context, String url, int timeoutSec, int zoom, String hint, String hintColor) {
         prefs(context).edit()
                 .putString(KEY_URL, url == null ? "" : url)
                 .putInt(KEY_TIMEOUT, timeoutSec)
+                .putInt(KEY_ZOOM, clampZoom(zoom))
                 .putString(KEY_HINT, hint == null ? "" : hint)
                 .putString(KEY_HINT_COLOR, hintColor == null ? DEFAULT_HINT_COLOR : hintColor)
                 .apply();

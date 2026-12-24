@@ -18,7 +18,7 @@ import java.nio.charset.StandardCharsets;
 
 final class IobrokerSync {
     interface Listener {
-        void onConfig(String url, int timeoutSec, String hint, String hintColor);
+        void onConfig(String url, int timeoutSec, int zoom, String hint, String hintColor);
     }
 
     private static final String CHANNEL = "simple-kiosk.0";
@@ -28,6 +28,7 @@ final class IobrokerSync {
     };
     private static final String STATE_URL = CHANNEL + ".url";
     private static final String STATE_TIMEOUT = CHANNEL + ".screensaverTimeout";
+    private static final String STATE_ZOOM = CHANNEL + ".zoom";
     private static final String STATE_HINT = CHANNEL + ".hint";
     private static final String STATE_HINT_COLOR = CHANNEL + ".hintColor";
     private static final long INTERVAL_MS = 5000;
@@ -62,7 +63,13 @@ final class IobrokerSync {
             try {
                 Config config = fetch();
                 if (config != null && running) {
-                    main.post(() -> listener.onConfig(config.url, config.timeoutSec, config.hint, config.hintColor));
+                    main.post(() -> listener.onConfig(
+                            config.url,
+                            config.timeoutSec,
+                            config.zoom,
+                            config.hint,
+                            config.hintColor
+                    ));
                 }
             } catch (Exception ignored) {
                 // Nächster Versuch folgt automatisch.
@@ -179,12 +186,13 @@ final class IobrokerSync {
                 return null;
             }
             int timeout = parseTimeout(valueOf(body, timeoutId, String.valueOf(Prefs.timeoutSec(context))));
+            int zoom = fetchZoom(context, channel + ".zoom");
             String hint = valueOf(body, hintId, Prefs.hint(context));
             String hintColor = valueOf(body, hintColorId, Prefs.hintColor(context));
             if (hintColor == null || hintColor.trim().isEmpty()) {
                 hintColor = Prefs.DEFAULT_HINT_COLOR;
             }
-            return new Config(url.trim(), timeout, hint == null ? "" : hint.trim(), hintColor.trim());
+            return new Config(url.trim(), timeout, zoom, hint == null ? "" : hint.trim(), hintColor.trim());
         } finally {
             connection.disconnect();
         }
@@ -230,6 +238,50 @@ final class IobrokerSync {
         }
     }
 
+    private int fetchZoom(Context context, String zoomId) {
+        HttpURLConnection connection = null;
+        try {
+            String endpoint = "http://" + Prefs.host(context) + ":" + Prefs.apiPort(context)
+                    + "/getPlainValue/" + zoomId;
+            connection = (HttpURLConnection) new URL(endpoint).openConnection();
+            connection.setConnectTimeout(4000);
+            connection.setReadTimeout(4000);
+            connection.setRequestMethod("GET");
+            if (connection.getResponseCode() != 200) {
+                return Prefs.DEFAULT_ZOOM;
+            }
+            String body = read(connection.getInputStream()).trim();
+            if (body.startsWith("\"") && body.endsWith("\"") && body.length() >= 2) {
+                body = body.substring(1, body.length() - 1);
+            }
+            if (body.isEmpty() || "null".equals(body) || "undefined".equals(body)) {
+                return Prefs.DEFAULT_ZOOM;
+            }
+            return parseZoom(body);
+        } catch (Exception ignored) {
+            return Prefs.DEFAULT_ZOOM;
+        } finally {
+            if (connection != null) {
+                connection.disconnect();
+            }
+        }
+    }
+
+    private static int parseZoom(String raw) {
+        try {
+            int value = (int) Math.round(Double.parseDouble(raw));
+            if (value < Prefs.MIN_ZOOM) {
+                return Prefs.MIN_ZOOM;
+            }
+            if (value > Prefs.MAX_ZOOM) {
+                return Prefs.MAX_ZOOM;
+            }
+            return value;
+        } catch (Exception e) {
+            return Prefs.DEFAULT_ZOOM;
+        }
+    }
+
     private static String read(InputStream stream) throws Exception {
         StringBuilder builder = new StringBuilder();
         try (BufferedReader reader = new BufferedReader(new InputStreamReader(stream, StandardCharsets.UTF_8))) {
@@ -244,12 +296,14 @@ final class IobrokerSync {
     private static final class Config {
         final String url;
         final int timeoutSec;
+        final int zoom;
         final String hint;
         final String hintColor;
 
-        Config(String url, int timeoutSec, String hint, String hintColor) {
+        Config(String url, int timeoutSec, int zoom, String hint, String hintColor) {
             this.url = url;
             this.timeoutSec = timeoutSec;
+            this.zoom = zoom;
             this.hint = hint;
             this.hintColor = hintColor;
         }

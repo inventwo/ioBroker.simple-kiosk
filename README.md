@@ -24,7 +24,7 @@ The adapter:
 - Detects the enabled `web`, `simple-api` and `vis-2` / `vis` instances
 - Builds a LAN VIS URL from the web adapter address and port
 - Creates and maintains the kiosk data points in `simple-kiosk.0.*`
-- Detects tablets that run the Simple Kiosk app and can give each named tablet its own start page and screensaver settings
+- Detects tablets that run the Simple Kiosk app and can give each named tablet its own start page, zoom and screensaver settings
 
 The VIS URL is **not** stored in the APK. After setup, the tablet reads URL, screensaver timeout, hint text and hint color from the adapter data points.
 
@@ -48,9 +48,10 @@ VIS and simple-api should be reachable in the local network without login. The t
 - **VIS URL**: Leave empty to detect vis-2 or vis automatically. Set a project URL if the tablet should open a specific view.
 - **Host override**: Leave empty to use the web bind address or the detected LAN IP.
 - **Screensaver timeout**: Idle time in seconds before the screensaver starts (10–3600, default 120).
+- **Zoom**: Scales the VIS page on the tablet (50–200, default 100). Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.
 - **Screensaver hint**: Optional text below the clock and date.
 - **Hint color**: HEX color for the hint text, default `#FFFFFF`.
-- **Tablets**: Tablets appear automatically after the app connects. Leave the name empty to use the default settings above. A name such as `Haus` or `Garten` creates a separate channel for that tablet.
+- **Tablets**: Tablets appear automatically after the app connects. Leave the name empty to use the default settings above. A name such as `Haus` or `Garten` creates a separate channel for that tablet, including its own zoom.
 
 ## Android app
 
@@ -86,6 +87,7 @@ The connection can later be changed by tapping seven times in the upper left cor
 |-------|------|-------------|
 | `simple-kiosk.0.url` | string | VIS address for the tablet |
 | `simple-kiosk.0.screensaverTimeout` | number | Screensaver delay in seconds |
+| `simple-kiosk.0.zoom` | number | VIS zoom in percent |
 | `simple-kiosk.0.hint` | string | Optional screensaver hint |
 | `simple-kiosk.0.hintColor` | string | HEX color of the hint text |
 | `simple-kiosk.0.host` | string | Detected LAN host |
@@ -96,6 +98,7 @@ The connection can later be changed by tapping seven times in the upper left cor
 | `simple-kiosk.0.assignments` | string | JSON map of tablet ID to assigned name |
 | `simple-kiosk.0.tablets.<id>.url` | string | VIS address for a named tablet |
 | `simple-kiosk.0.tablets.<id>.screensaverTimeout` | number | Screensaver delay for a named tablet |
+| `simple-kiosk.0.tablets.<id>.zoom` | number | VIS zoom in percent for a named tablet |
 | `simple-kiosk.0.tablets.<id>.hint` | string | Screensaver hint for a named tablet |
 | `simple-kiosk.0.tablets.<id>.hintColor` | string | Hint color for a named tablet |
 
@@ -112,7 +115,7 @@ If you like our work and would like to support us, we appreciate any donation.
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
-- (skvarel) Added detailed English and German documentation
+- (skvarel) Added a zoom factor for the VIS page, including a separate value for each named tablet
 
 ### 0.0.1
 - (skvarel) Initial release

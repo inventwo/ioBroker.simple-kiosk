@@ -47,6 +47,19 @@
 			"lg": 4,
 			"xl": 4
 		},
+		"zoom": {
+			"type": "number",
+			"label": "Zoom (%)",
+			"help": "Scales the VIS page on the tablet. 100 is normal size. Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.",
+			"min": 50,
+			"max": 200,
+			"newLine": true,
+			"xs": 12,
+			"sm": 12,
+			"md": 6,
+			"lg": 4,
+			"xl": 4
+		},
 		"hint": {
 			"type": "text",
 			"label": "Screensaver hint",
@@ -71,7 +84,7 @@
 		},
 		"_tabletsIntro": {
 			"type": "staticText",
-			"text": "Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page and screensaver settings.",
+			"text": "Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page, zoom and screensaver settings.",
 			"newLine": true,
 			"xs": 12,
 			"sm": 12,
@@ -104,21 +117,21 @@
 					"type": "text",
 					"attr": "id",
 					"title": "Tablet ID",
-					"width": "18%",
+					"width": "16%",
 					"disabled": true
 				},
 				{
 					"type": "text",
 					"attr": "name",
 					"title": "Name",
-					"width": "14%",
+					"width": "12%",
 					"default": ""
 				},
 				{
 					"type": "text",
 					"attr": "url",
 					"title": "VIS URL",
-					"width": "28%",
+					"width": "22%",
 					"default": ""
 				},
 				{
@@ -129,6 +142,15 @@
 					"min": 10,
 					"max": 3600,
 					"default": 120
+				},
+				{
+					"type": "number",
+					"attr": "zoom",
+					"title": "Zoom (%)",
+					"width": "10%",
+					"min": 50,
+					"max": 200,
+					"default": 100
 				},
 				{
 					"type": "text",

@@ -8,11 +8,13 @@ const utils = require('@iobroker/adapter-core');
 const {
 	DEFAULT_TIMEOUT,
 	DEFAULT_HINT_COLOR,
+	DEFAULT_ZOOM,
 	isTrue,
 	isEmptyValue,
 	hostFromBind,
 	detectLanIp,
 	clampTimeout,
+	clampZoom,
 	normalizeHintColor,
 	buildVisUrl,
 	resolveApiInfo,
@@ -196,6 +198,21 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
+		await this.setObjectNotExistsAsync(`${base}zoom`, {
+			type: 'state',
+			common: {
+				name: 'Zoom',
+				type: 'number',
+				role: 'level',
+				read: true,
+				write: true,
+				unit: '%',
+				min: 50,
+				max: 200,
+				def: DEFAULT_ZOOM,
+			},
+			native: {},
+		});
 		await this.setObjectNotExistsAsync(`${base}hint`, {
 			type: 'state',
 			common: {
@@ -296,6 +313,7 @@ class SimpleKiosk extends utils.Adapter {
 				{
 					url: this.config.url,
 					screensaverTimeout: this.config.screensaverTimeout,
+					zoom: this.config.zoom,
 					hint: this.config.hint,
 					hintColor: this.config.hintColor,
 				},
@@ -327,29 +345,33 @@ class SimpleKiosk extends utils.Adapter {
 
 	/**
 	 * @param {string} prefix - Empty for defaults, otherwise tablets.<id>
-	 * @param {{ url?: unknown, screensaverTimeout?: unknown, hint?: unknown, hintColor?: unknown }} settings - Desired values
+	 * @param {{ url?: unknown, screensaverTimeout?: unknown, zoom?: unknown, hint?: unknown, hintColor?: unknown }} settings - Desired values
 	 * @param {boolean} applySettings - True to apply config values
 	 */
 	async publishSettingStates(prefix, settings, applySettings) {
 		const base = prefix ? `${prefix}.` : '';
 		let url;
 		let timeout;
+		let zoom;
 		let hint;
 		let hintColor;
 		if (applySettings) {
 			url = await this.resolveUrl(settings.url, `${base}url`);
 			timeout = clampTimeout(settings.screensaverTimeout);
+			zoom = clampZoom(settings.zoom);
 			hint = String(settings.hint || '');
 			hintColor = normalizeHintColor(settings.hintColor);
 		} else {
 			url = await this.resolveUrl('', `${base}url`);
 			timeout = clampTimeout((await this.getStateAsync(`${base}screensaverTimeout`))?.val);
+			zoom = clampZoom((await this.getStateAsync(`${base}zoom`))?.val);
 			hint = String((await this.getStateAsync(`${base}hint`))?.val || '');
 			hintColor = normalizeHintColor((await this.getStateAsync(`${base}hintColor`))?.val);
 		}
 
 		await this.setStateChangedAsync(`${base}url`, url, true);
 		await this.setStateChangedAsync(`${base}screensaverTimeout`, timeout, true);
+		await this.setStateChangedAsync(`${base}zoom`, zoom, true);
 		await this.setStateChangedAsync(`${base}hint`, hint, true);
 		await this.setStateChangedAsync(`${base}hintColor`, hintColor, true);
 	}
@@ -539,6 +561,7 @@ class SimpleKiosk extends utils.Adapter {
 			const tablets = mergeTabletConfig(this.config.tablets, this.discoveredIds, {
 				url: this.config.url,
 				screensaverTimeout: this.config.screensaverTimeout,
+				zoom: this.config.zoom,
 				hint: this.config.hint,
 				hintColor: this.config.hintColor,
 			});
@@ -550,6 +573,7 @@ class SimpleKiosk extends utils.Adapter {
 						url: this.config.url || '',
 						hostOverride: this.config.hostOverride || '',
 						screensaverTimeout: clampTimeout(this.config.screensaverTimeout),
+						zoom: clampZoom(this.config.zoom),
 						hint: this.config.hint || '',
 						hintColor: normalizeHintColor(this.config.hintColor),
 						tablets,
@@ -594,6 +618,10 @@ class SimpleKiosk extends utils.Adapter {
 			}
 			if (key === 'screensaverTimeout') {
 				await this.setStateChangedAsync(`${prefix}screensaverTimeout`, clampTimeout(state.val), true);
+				return;
+			}
+			if (key === 'zoom') {
+				await this.setStateChangedAsync(`${prefix}zoom`, clampZoom(state.val), true);
 				return;
 			}
 			if (key === 'hint') {

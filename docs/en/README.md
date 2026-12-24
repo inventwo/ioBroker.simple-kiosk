@@ -94,6 +94,7 @@ Open **Instances**, then the settings of `simple-kiosk.0`.
 | VIS URL | Leave empty to open vis-2 or vis automatically. Enter a full address if the tablet should open a specific VIS view. |
 | Host override | Leave empty to use the detected LAN address. Enter an IP if the automatic address is wrong. |
 | Screensaver timeout | Seconds without touch before the clock appears. Default: 120. Allowed: 10 to 3600. |
+| Zoom | Scales the VIS page. Default: 100. Allowed: 50 to 200. Use a smaller value if parts of the page are cut off. Use a larger value if everything looks too small. |
 | Screensaver hint | Optional text under the clock and date. |
 | Hint color | Color of that text, for example `#FFFFFF`. |
 
@@ -119,13 +120,14 @@ This is enough if every tablet should show the same VIS page and the same screen
 ### Each tablet gets its own settings
 
 1. Enter a name such as `Haus` or `Garten`.
-2. Set the VIS URL, timeout, hint and hint color for that row.
+2. Set the VIS URL, timeout, zoom, hint and hint color for that row.
 3. Save the instance settings.
 
 The adapter then creates a separate channel, for example:
 
 - `simple-kiosk.0.tablets.<tablet-id>.url`
 - `simple-kiosk.0.tablets.<tablet-id>.screensaverTimeout`
+- `simple-kiosk.0.tablets.<tablet-id>.zoom`
 - `simple-kiosk.0.tablets.<tablet-id>.hint`
 - `simple-kiosk.0.tablets.<tablet-id>.hintColor`
 
@@ -155,6 +157,7 @@ If you delete the name and save again, that tablet goes back to the default sett
 | --- | --- |
 | `simple-kiosk.0.url` | VIS address used by tablets without their own name |
 | `simple-kiosk.0.screensaverTimeout` | Default screensaver delay in seconds |
+| `simple-kiosk.0.zoom` | Default VIS zoom in percent |
 | `simple-kiosk.0.hint` | Default screensaver hint |
 | `simple-kiosk.0.hintColor` | Default hint color |
 | `simple-kiosk.0.host` | Address to enter on the tablet |
@@ -164,7 +167,9 @@ If you delete the name and save again, that tablet goes back to the default sett
 | `simple-kiosk.0.register` | Last registration message from a tablet |
 | `simple-kiosk.0.assignments` | Which tablet ID has which name |
 
-You can also change the default URL, timeout, hint and hint color in the objects view. The instance settings are the easier place for beginners.
+You can also change the default URL, timeout, zoom, hint and hint color in the objects view. The instance settings are the easier place for beginners.
+
+The zoom works only with the current Simple Kiosk app. After an adapter update, install the new APK on the tablet.
 
 ## Troubleshooting
 
@@ -202,3 +207,10 @@ You can also change the default URL, timeout, hint and hint color in the objects
 **The connection data on the tablet is wrong**
 
 Tap seven times in the upper left corner and enter host and port again.
+
+**The VIS page is too large or too small**
+
+- Open the instance settings and change **Zoom**.
+- For a named tablet, change the zoom in that tablet row.
+- Wait about 5 seconds.
+- If nothing changes, install the current `Simple-Kiosk.apk` on the tablet.

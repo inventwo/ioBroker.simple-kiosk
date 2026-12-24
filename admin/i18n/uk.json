@@ -8,10 +8,12 @@
 	"Name": "Назва",
 	"Optional text below the clock and date.": "Необов'язковий текст під годинником і датою.",
 	"Refresh tablet list": "Оновити список планшетів",
+	"Scales the VIS page on the tablet. 100 is normal size. Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.": "Масштабує сторінку VIS на планшеті. 100 - нормальний розмір. Використовуйте менше значення, якщо частини сторінки обрізано, або більше значення, якщо все виглядає замало.",
 	"Screensaver hint": "Підказка заставки",
 	"Screensaver timeout (seconds)": "Тайм-аут заставки (секунди)",
 	"Tablet ID": "ID планшета",
-	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page and screensaver settings.": "Планшети з програмою Simple Kiosk з’являються тут автоматично. Дайте ім’я, наприклад Haus або Garten, щоб створити власну стартову сторінку та заставку.",
+	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page, zoom and screensaver settings.": "Планшети з програмою Simple Kiosk з’являються тут автоматично. Дайте ім’я, наприклад Haus або Garten, щоб створити власну стартову сторінку, масштаб і заставку.",
 	"The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.": "Адаптер визначає URL VIS, LAN-хост і порт simple-api. Залиште URL порожнім, щоб автоматично використати vis-2 або vis. Налаштування зберігаються в станах адаптера.",
-	"VIS URL": "URL VIS"
+	"VIS URL": "URL VIS",
+	"Zoom (%)": "Масштаб (%)"
 }

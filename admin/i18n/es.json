@@ -8,10 +8,12 @@
 	"Name": "Nombre",
 	"Optional text below the clock and date.": "Texto opcional debajo del reloj y la fecha.",
 	"Refresh tablet list": "Actualizar lista de tabletas",
+	"Scales the VIS page on the tablet. 100 is normal size. Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.": "Escala la página VIS en la tableta. 100 es el tamaño normal. Utilice un valor menor si se cortan partes de la página o un valor mayor si todo parece demasiado pequeño.",
 	"Screensaver hint": "Aviso del salvapantallas",
 	"Screensaver timeout (seconds)": "Tiempo del salvapantallas (segundos)",
 	"Tablet ID": "ID de tableta",
-	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page and screensaver settings.": "Las tabletas con la app Simple Kiosk aparecen aquí automáticamente. Asigne un nombre como Haus o Garten para crear una página de inicio y un salvapantallas propios.",
+	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page, zoom and screensaver settings.": "Las tabletas con la app Simple Kiosk aparecen aquí automáticamente. Asigne un nombre como Haus o Garten para crear una página de inicio, un zoom y un salvapantallas propios.",
 	"The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.": "El adaptador detecta la URL de VIS, el host LAN y el puerto de simple-api. Deje la URL vacía para usar vis-2 o vis automáticamente. Los ajustes se guardan en los estados del adaptador.",
-	"VIS URL": "URL de VIS"
+	"VIS URL": "URL de VIS",
+	"Zoom (%)": "Zoom (%)"
 }
