@@ -1,0 +1,33 @@
+---
+description: Testing with @iobroker/testing
+globs: test/**,*.test.js
+alwaysApply: false
+---
+
+# Testing
+
+Use **only** `@iobroker/testing`.
+
+## Scripts
+
+- `npm run test:unit` — unit tests
+- `npm run test:package` — validates package.json, io-package.json, admin JSON
+- `npm test` — unit + package tests
+- `npm run test:integration` — local integration tests via js-controller
+
+## Files
+
+```javascript
+// test/package.js
+tests.packageFiles(path.join(__dirname, '..'));
+
+// test/integration.js
+tests.integration(path.join(__dirname, '..'));
+```
+
+## Rules
+
+- Configure via the testing harness
+- Start via `harness.startAdapterAndWait()`
+- Verify via states and objects from the harness
+- Do not call real tablets or production ioBroker hosts from tests

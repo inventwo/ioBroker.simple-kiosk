@@ -1,0 +1,249 @@
+{
+	"common": {
+		"name": "simple-kiosk",
+		"version": "0.0.1",
+		"news": {
+			"0.0.1": {
+				"en": "initial release",
+				"de": "Erstveröffentlichung",
+				"ru": "Начальная версия",
+				"pt": "lançamento inicial",
+				"nl": "Eerste uitgave",
+				"fr": "Première version",
+				"it": "Versione iniziale",
+				"es": "Versión inicial",
+				"pl": "Pierwsze wydanie",
+				"uk": "Початкова версія",
+				"zh-cn": "首次出版"
+			}
+		},
+		"titleLang": {
+			"en": "Simple Kiosk",
+			"de": "Simple Kiosk",
+			"ru": "Simple Kiosk",
+			"pt": "Simple Kiosk",
+			"nl": "Simple Kiosk",
+			"fr": "Simple Kiosk",
+			"it": "Simple Kiosk",
+			"es": "Simple Kiosk",
+			"pl": "Simple Kiosk",
+			"uk": "Simple Kiosk",
+			"zh-cn": "Simple Kiosk"
+		},
+		"desc": {
+			"en": "Provides kiosk settings for Android wall tablets that display ioBroker VIS with a clock screensaver",
+			"de": "Bietet Kioskeinstellungen für Android-Wandtabletts, die ioBroker VIS mit einem Uhr-Bildschirmschoner anzeigen",
+			"ru": "Предоставляет настройки киоска для настенных планшетов Android, на которых отображается ioBroker VIS с заставкой часов.",
+			"pt": "Fornece configurações de quiosque para tablets de parede Android que exibem o ioBroker VIS com um protetor de tela de relógio",
+			"nl": "Biedt kioskinstellingen voor Android-wandtablets die ioBroker VIS weergeven met een klokscreensaver",
+			"fr": "Fournit des paramètres de kiosque pour les tablettes murales Android qui affichent ioBroker VIS avec un économiseur d'écran d'horloge",
+			"it": "Fornisce le impostazioni del chiosco per tablet Android a muro che visualizzano ioBroker VIS con un salvaschermo con orologio",
+			"es": "Proporciona configuraciones de quiosco para tabletas de pared Android que muestran ioBroker VIS con un protector de pantalla de reloj",
+			"pl": "Udostępnia ustawienia kiosku dla tabletów ściennych z systemem Android, które wyświetlają ioBroker VIS z wygaszaczem ekranu z zegarem",
+			"uk": "Надає налаштування кіоску для настінних планшетів Android, які відображають ioBroker VIS із заставкою годинника",
+			"zh-cn": "为 Android 壁式平板电脑提供信息亭设置，显示带有时钟屏幕保护程序的 ioBroker VIS"
+		},
+		"authors": [
+			"skvarel <skvarel@inventwo.com>"
+		],
+		"keywords": [
+			"kiosk",
+			"vis",
+			"tablet",
+			"screensaver"
+		],
+		"licenseInformation": {
+			"type": "free",
+			"license": "MIT"
+		},
+		"platform": "Javascript/Node.js",
+		"icon": "simple-kiosk.png",
+		"enabled": true,
+		"extIcon": "https://raw.githubusercontent.com/inventwo/ioBroker.simple-kiosk/main/admin/simple-kiosk.png",
+		"readme": "https://github.com/inventwo/ioBroker.simple-kiosk/blob/main/README.md",
+		"loglevel": "info",
+		"tier": 3,
+		"mode": "daemon",
+		"type": "visualization",
+		"compact": true,
+		"connectionType": "local",
+		"dataSource": "poll",
+		"adminUI": {
+			"config": "json"
+		},
+		"messagebox": true,
+		"supportedMessages": {
+			"help": true
+		},
+		"dependencies": [
+			{
+				"js-controller": ">=6.0.11"
+			}
+		],
+		"globalDependencies": [
+			{
+				"admin": ">=7.6.20"
+			}
+		]
+	},
+	"native": {
+		"url": "",
+		"hostOverride": "",
+		"screensaverTimeout": 120,
+		"hint": "",
+		"hintColor": "#FFFFFF",
+		"tablets": []
+	},
+	"objects": [],
+	"instanceObjects": [
+		{
+			"_id": "info",
+			"type": "channel",
+			"common": {
+				"name": "Information"
+			},
+			"native": {}
+		},
+		{
+			"_id": "info.connection",
+			"type": "state",
+			"common": {
+				"name": "Web and simple-api reachable",
+				"type": "boolean",
+				"role": "indicator.connected",
+				"read": true,
+				"write": false,
+				"def": false
+			},
+			"native": {}
+		},
+		{
+			"_id": "info.discovered",
+			"type": "state",
+			"common": {
+				"name": "Discovered tablets",
+				"type": "string",
+				"role": "json",
+				"read": true,
+				"write": false,
+				"def": "[]"
+			},
+			"native": {}
+		},
+		{
+			"_id": "url",
+			"type": "state",
+			"common": {
+				"name": "VIS URL",
+				"type": "string",
+				"role": "url",
+				"read": true,
+				"write": true,
+				"def": ""
+			},
+			"native": {}
+		},
+		{
+			"_id": "screensaverTimeout",
+			"type": "state",
+			"common": {
+				"name": "Screensaver timeout",
+				"type": "number",
+				"role": "level",
+				"read": true,
+				"write": true,
+				"unit": "s",
+				"min": 10,
+				"max": 3600,
+				"def": 120
+			},
+			"native": {}
+		},
+		{
+			"_id": "hint",
+			"type": "state",
+			"common": {
+				"name": "Screensaver hint",
+				"type": "string",
+				"role": "text",
+				"read": true,
+				"write": true,
+				"def": ""
+			},
+			"native": {}
+		},
+		{
+			"_id": "hintColor",
+			"type": "state",
+			"common": {
+				"name": "Hint color",
+				"type": "string",
+				"role": "level.color.rgb",
+				"read": true,
+				"write": true,
+				"def": "#FFFFFF"
+			},
+			"native": {}
+		},
+		{
+			"_id": "host",
+			"type": "state",
+			"common": {
+				"name": "ioBroker host",
+				"type": "string",
+				"role": "text",
+				"read": true,
+				"write": false,
+				"def": ""
+			},
+			"native": {}
+		},
+		{
+			"_id": "apiPort",
+			"type": "state",
+			"common": {
+				"name": "simple-api port",
+				"type": "number",
+				"role": "value.port",
+				"read": true,
+				"write": false,
+				"def": 8087
+			},
+			"native": {}
+		},
+		{
+			"_id": "register",
+			"type": "state",
+			"common": {
+				"name": "Tablet registration",
+				"type": "string",
+				"role": "text",
+				"read": true,
+				"write": true,
+				"def": ""
+			},
+			"native": {}
+		},
+		{
+			"_id": "assignments",
+			"type": "state",
+			"common": {
+				"name": "Tablet assignments",
+				"type": "string",
+				"role": "json",
+				"read": true,
+				"write": false,
+				"def": "{}"
+			},
+			"native": {}
+		},
+		{
+			"_id": "tablets",
+			"type": "folder",
+			"common": {
+				"name": "Tablets"
+			},
+			"native": {}
+		}
+	]
+}

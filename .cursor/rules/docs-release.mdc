@@ -1,0 +1,30 @@
+---
+description: README, changelog, and release workflow
+globs: README.md,io-package.json,CHANGELOG_OLD.md
+alwaysApply: false
+---
+
+# Documentation & Releases
+
+## README (English)
+
+Keep user-facing sections current: what the adapter does, configuration, data points, usage.
+
+Installation text, if present, only points to ioBroker Admin or `iobroker add simple-kiosk`.
+
+## Changelog
+
+- New user-facing entries only under `### **WORK IN PROGRESS**`
+- Format: `- (skvarel) Added|Fixed|Modified|Replaced|Removed ...`
+- No bold tags such as `**FIXED**`
+- Never edit released version blocks or `CHANGELOG_OLD.md` by hand
+
+## io-package.json
+
+- Keep `common.version` in sync with `package.json`
+- Do not bump the version by hand
+- New config options need defaults in `native`
+
+## Release
+
+Do not run `npm run release` unless the user explicitly asks.

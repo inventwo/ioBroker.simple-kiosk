@@ -1,0 +1,43 @@
+---
+description: ioBroker.simple-kiosk — project context, local-only workflow (always apply)
+alwaysApply: true
+---
+
+# ioBroker.simple-kiosk
+
+inventwo Simple Kiosk adapter. The Android app **Simple Kiosk** shows ioBroker VIS and starts a clock screensaver after idle time. Adapter logic lives in `main.js` and `lib/kiosk.js`. Default settings live in `simple-kiosk.0.*`. Named tablets use `simple-kiosk.0.tablets.<id>.*`. The bundled APK is `apk/Simple-Kiosk.apk`. Android sources live in `android/`.
+
+## Current phase
+
+- Work **only in this local folder**. Do not push, publish, tag, or change `https://github.com/inventwo/ioBroker.kiosk-browser`.
+- That existing repo stays the APK and JavaScript project. It is not this adapter.
+- This adapter gets its own later repo `inventwo/ioBroker.simple-kiosk`. Do not create, rename, or fill that repo until the user asks.
+- GitHub and npm come later, and only when the user asks.
+- `_backup/simple-kiosk.js` is the source that should become the adapter logic. Do not delete it.
+
+## Stack
+
+- Created with the official `@iobroker/create-adapter` (answers in `.create-adapter.json`)
+- Plain **JavaScript** in `main.js` — no TypeScript build step
+- Type hints via JSDoc + `lib/adapter-config.d.ts`; local check: `npm run check`
+- Admin UI via **jsonConfig** (`admin/jsonConfig.json`)
+- Daemon, local network, visualization category
+- Follow `AGENTS.md` for ioBroker adapter rules
+
+## Git (mandatory)
+
+- Never run `git commit`, `git push`, `git remote`, npm publish, or GitHub API writes unless the user explicitly asks
+- Never change the existing remote repository in this phase
+
+## Changelog & README
+
+- README is English
+- User-facing changes go under `### **WORK IN PROGRESS**`
+- Do not edit released changelog blocks or `CHANGELOG_OLD.md` by hand
+- Do not run `npm run translate` unless the user asks — owner translates before release
+
+## Scope
+
+- Minimal, focused diffs
+- After code changes: `npm run lint`, `npm run check`, `npm test`
+- Further conventions: `.cursor/rules/`

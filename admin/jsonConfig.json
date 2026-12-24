@@ -1,0 +1,155 @@
+{
+	"i18n": true,
+	"type": "panel",
+	"items": {
+		"_intro": {
+			"type": "staticText",
+			"text": "The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.",
+			"newLine": true,
+			"xs": 12,
+			"sm": 12,
+			"md": 12,
+			"lg": 12,
+			"xl": 12
+		},
+		"url": {
+			"type": "text",
+			"label": "VIS URL",
+			"help": "Leave empty to detect vis-2 or vis automatically. Enter a project URL if the tablet should open a specific VIS view.",
+			"newLine": true,
+			"xs": 12,
+			"sm": 12,
+			"md": 12,
+			"lg": 8,
+			"xl": 8
+		},
+		"hostOverride": {
+			"type": "text",
+			"label": "Host override",
+			"help": "Leave empty to use the web bind address or the detected LAN IP.",
+			"newLine": true,
+			"xs": 12,
+			"sm": 12,
+			"md": 6,
+			"lg": 4,
+			"xl": 4
+		},
+		"screensaverTimeout": {
+			"type": "number",
+			"label": "Screensaver timeout (seconds)",
+			"help": "Idle time without touch before the clock screensaver starts.",
+			"min": 10,
+			"max": 3600,
+			"newLine": true,
+			"xs": 12,
+			"sm": 12,
+			"md": 6,
+			"lg": 4,
+			"xl": 4
+		},
+		"hint": {
+			"type": "text",
+			"label": "Screensaver hint",
+			"help": "Optional text below the clock and date.",
+			"newLine": true,
+			"xs": 12,
+			"sm": 12,
+			"md": 12,
+			"lg": 8,
+			"xl": 8
+		},
+		"hintColor": {
+			"type": "color",
+			"label": "Hint color",
+			"help": "HEX color for the hint text, for example #FFFFFF or #FF0000.",
+			"newLine": true,
+			"xs": 12,
+			"sm": 12,
+			"md": 6,
+			"lg": 4,
+			"xl": 4
+		},
+		"_tabletsIntro": {
+			"type": "staticText",
+			"text": "Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page and screensaver settings.",
+			"newLine": true,
+			"xs": 12,
+			"sm": 12,
+			"md": 12,
+			"lg": 12,
+			"xl": 12
+		},
+		"_loadTablets": {
+			"type": "sendTo",
+			"command": "getTablets",
+			"label": "Refresh tablet list",
+			"icon": "refresh",
+			"variant": "contained",
+			"useNative": true,
+			"onLoaded": true,
+			"showProcess": true,
+			"newLine": true,
+			"xs": 12,
+			"sm": 6,
+			"md": 4,
+			"lg": 3,
+			"xl": 3
+		},
+		"tablets": {
+			"type": "table",
+			"newLine": true,
+			"uniqueColumns": ["id"],
+			"items": [
+				{
+					"type": "text",
+					"attr": "id",
+					"title": "Tablet ID",
+					"width": "18%",
+					"disabled": true
+				},
+				{
+					"type": "text",
+					"attr": "name",
+					"title": "Name",
+					"width": "14%",
+					"default": ""
+				},
+				{
+					"type": "text",
+					"attr": "url",
+					"title": "VIS URL",
+					"width": "28%",
+					"default": ""
+				},
+				{
+					"type": "number",
+					"attr": "screensaverTimeout",
+					"title": "Screensaver timeout (seconds)",
+					"width": "12%",
+					"min": 10,
+					"max": 3600,
+					"default": 120
+				},
+				{
+					"type": "text",
+					"attr": "hint",
+					"title": "Screensaver hint",
+					"width": "16%",
+					"default": ""
+				},
+				{
+					"type": "color",
+					"attr": "hintColor",
+					"title": "Hint color",
+					"width": "12%",
+					"default": "#FFFFFF"
+				}
+			],
+			"xs": 12,
+			"sm": 12,
+			"md": 12,
+			"lg": 12,
+			"xl": 12
+		}
+	}
+}

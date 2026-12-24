@@ -1,0 +1,43 @@
+---
+description: ioBroker adapter code quality and JavaScript conventions
+globs: main.js,lib/**,eslint.config.mjs,prettier.config.mjs
+alwaysApply: false
+---
+
+# Code Quality
+
+## Style
+
+- Plain JavaScript, no runtime build step
+- async/await for asynchronous operations
+- JSDoc on public methods where helpful
+- Use `this.log.*` — never `console.log` in adapter code
+- Tabs and single quotes
+- ESLint via `@iobroker/eslint-config`
+
+## Resource cleanup
+
+Clear timers in `onUnload()` with adapter helpers and always call `callback()`:
+
+```javascript
+onUnload(callback) {
+	try {
+		if (this.pollTimer) {
+			this.clearTimeout(this.pollTimer);
+			this.pollTimer = undefined;
+		}
+		callback();
+	} catch (error) {
+		this.log.error(`Error during unload: ${error.message}`);
+		callback();
+	}
+}
+```
+
+Use `this.setTimeout()` / `this.setInterval()` and the matching clear helpers.
+
+## Error handling
+
+- Wrap async work in try/catch; log errors, do not crash the adapter
+- Use adapter log levels: error, warn, info, debug
+- Prefer native `fetch` (Node 22+) over axios

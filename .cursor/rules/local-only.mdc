@@ -1,0 +1,25 @@
+---
+description: Keep this adapter local until the user asks for GitHub or npm
+alwaysApply: true
+---
+
+# Local only
+
+This project stays on disk in `d:\Github\ioBroker.simple-kiosk` until the user says otherwise.
+
+## Allowed
+
+- Edit local files
+- Run local checks (`npm run lint`, `npm test`, `npm run check`, `npm run dev-server`)
+- Read the existing GitHub repo `inventwo/ioBroker.kiosk-browser` for context. That repo is the APK and JavaScript project, not this adapter.
+
+## Not allowed unless the user explicitly asks
+
+- `git push`, force-push, tags, GitHub releases
+- Creating or updating a remote repository
+- `npm publish` or adding the adapter to ioBroker latest/stable
+- Replacing or renaming `inventwo/ioBroker.kiosk-browser`
+- Creating the later adapter repo `inventwo/ioBroker.simple-kiosk`
+- Opening issues or pull requests
+
+Reading public GitHub pages is fine. Writing to GitHub or npm is not.

@@ -1,0 +1,17 @@
+{
+	"The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.": "The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.",
+	"VIS URL": "VIS URL",
+	"Leave empty to detect vis-2 or vis automatically. Enter a project URL if the tablet should open a specific VIS view.": "Leave empty to detect vis-2 or vis automatically. Enter a project URL if the tablet should open a specific VIS view.",
+	"Host override": "Host override",
+	"Leave empty to use the web bind address or the detected LAN IP.": "Leave empty to use the web bind address or the detected LAN IP.",
+	"Screensaver timeout (seconds)": "Screensaver timeout (seconds)",
+	"Idle time without touch before the clock screensaver starts.": "Idle time without touch before the clock screensaver starts.",
+	"Screensaver hint": "Screensaver hint",
+	"Optional text below the clock and date.": "Optional text below the clock and date.",
+	"Hint color": "Hint color",
+	"HEX color for the hint text, for example #FFFFFF or #FF0000.": "HEX color for the hint text, for example #FFFFFF or #FF0000.",
+	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page and screensaver settings.": "Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page and screensaver settings.",
+	"Refresh tablet list": "Refresh tablet list",
+	"Tablet ID": "Tablet ID",
+	"Name": "Name"
+}

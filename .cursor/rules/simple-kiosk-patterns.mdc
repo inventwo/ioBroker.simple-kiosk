@@ -1,0 +1,40 @@
+---
+description: Planned simple-kiosk adapter behavior from the current VIS kiosk project
+globs: main.js,lib/**,admin/**,io-package.json
+alwaysApply: false
+---
+
+# Simple Kiosk patterns
+
+Keep the VIS kiosk behavior from `_backup/simple-kiosk.js`:
+
+- Detect enabled `web`, `simple-api`, and `vis-2` or `vis` instances
+- Build a LAN VIS URL from web bind/port and the active VIS path
+- Keep existing adapter state values; fill defaults only when empty
+- Create datapoints only in the adapter namespace `simple-kiosk.0.*`
+
+## Datapoints
+
+- `simple-kiosk.0.url`
+- `simple-kiosk.0.screensaverTimeout` (default 120)
+- `simple-kiosk.0.hint`
+- `simple-kiosk.0.hintColor` (default `#FFFFFF`)
+- `simple-kiosk.0.host`
+- `simple-kiosk.0.apiPort`
+- `simple-kiosk.0.info.connection`
+- `simple-kiosk.0.info.discovered`
+- `simple-kiosk.0.register`
+- `simple-kiosk.0.assignments`
+- `simple-kiosk.0.tablets.<id>.url`
+- `simple-kiosk.0.tablets.<id>.screensaverTimeout`
+- `simple-kiosk.0.tablets.<id>.hint`
+- `simple-kiosk.0.tablets.<id>.hintColor`
+
+The Android APK is stored in `apk/Simple-Kiosk.apk`. The app registers its tablet ID, reads `simple-kiosk.0.assignments`, and then uses either the default states or `simple-kiosk.0.tablets.<id>.*`. Older userdata IDs remain a fallback.
+
+## Constraints
+
+- Local network only
+- Warn if `web` or `simple-api` authentication is enabled — the tablet app currently expects no login
+- Warn if simple-api uses HTTPS — the tablet app currently uses HTTP
+- Do not hardcode a public VIS URL

@@ -1,0 +1,50 @@
+{
+	"cli": true,
+	"target": "directory",
+	"adapterName": "simple-kiosk",
+	"title": "Simple Kiosk",
+	"description": "Provides kiosk settings for Android wall tablets that display ioBroker VIS with a clock screensaver",
+	"keywords": [
+		"kiosk",
+		"vis",
+		"tablet",
+		"screensaver"
+	],
+	"contributors": [
+		"jkvarel",
+		"skvarel"
+	],
+	"expert": "no",
+	"features": [
+		"adapter"
+	],
+	"adminFeatures": [],
+	"type": "visualization",
+	"startMode": "daemon",
+	"connectionType": "local",
+	"dataSource": "poll",
+	"connectionIndicator": "no",
+	"language": "JavaScript",
+	"nodeVersion": "22",
+	"adminUi": "json",
+	"tools": [
+		"ESLint",
+		"type checking"
+	],
+	"eslintConfig": "official",
+	"releaseScript": "yes",
+	"devServer": "local",
+	"devServerPort": 8081,
+	"indentation": "Tab",
+	"quotes": "single",
+	"authorName": "skvarel",
+	"authorGithub": "inventwo",
+	"authorEmail": "skvarel@inventwo.com",
+	"gitRemoteProtocol": "HTTPS",
+	"gitCommit": "no",
+	"defaultBranch": "main",
+	"license": "MIT License",
+	"dependabot": "yes",
+	"replay": "D:\\Github\\ioBroker.simple-kiosk\\_backup\\.create-adapter.replay.json",
+	"creatorVersion": "4.3.0"
+}

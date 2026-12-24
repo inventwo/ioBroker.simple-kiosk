@@ -1,0 +1,11 @@
+---
+description: Git workflow restrictions for this repository
+alwaysApply: true
+---
+
+# Git Workflow
+
+- Do not commit unless the user explicitly asks
+- Do not push, publish, or change remotes unless the user explicitly asks
+- After a requested local commit, stop and let the user handle the remote
+- Never run destructive git commands unless the user explicitly requests them

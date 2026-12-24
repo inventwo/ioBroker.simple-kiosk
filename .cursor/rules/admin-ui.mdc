@@ -1,0 +1,26 @@
+---
+description: jsonConfig admin UI and i18n for ioBroker.simple-kiosk
+globs: admin/**
+alwaysApply: false
+---
+
+# Admin UI (jsonConfig)
+
+## Files
+
+- `admin/jsonConfig.json` — UI definition
+- `admin/i18n/*.json` — translations
+- Adapter icon: `admin/simple-kiosk.png`
+
+## jsonConfig guidelines
+
+- End-user friendly labels and tooltips
+- Sensible defaults
+- Every jsonConfig field must exist in `io-package.json` → `native` with a default
+- Keep `lib/adapter-config.d.ts` in sync with `native`
+
+## Translations
+
+- Add new English labels to jsonConfig / `en.json`
+- Do not run `npm run translate` unless the user asks
+- Do not leave non-English files half-updated when translations are requested
