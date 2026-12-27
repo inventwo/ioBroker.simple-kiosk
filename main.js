@@ -26,6 +26,7 @@ const {
 	mergeTabletConfig,
 	objectsHaveCustomSettings,
 } = require('./lib/kiosk');
+const { objectName } = require('./lib/i18n-names');
 
 class SimpleKiosk extends utils.Adapter {
 	/**
@@ -70,17 +71,17 @@ class SimpleKiosk extends utils.Adapter {
 	 * Creates adapter states if they are missing.
 	 */
 	async ensureStates() {
-		await this.setObjectNotExistsAsync('info', {
+		await this.ensureNamedObject('info', {
 			type: 'channel',
 			common: {
-				name: 'Information',
+				name: objectName('info'),
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync('info.connection', {
+		await this.ensureNamedObject('info.connection', {
 			type: 'state',
 			common: {
-				name: 'Web and simple-api reachable',
+				name: objectName('info.connection'),
 				type: 'boolean',
 				role: 'indicator.connected',
 				read: true,
@@ -89,10 +90,10 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync('info.discovered', {
+		await this.ensureNamedObject('info.discovered', {
 			type: 'state',
 			common: {
-				name: 'Discovered tablets',
+				name: objectName('info.discovered'),
 				type: 'string',
 				role: 'json',
 				read: true,
@@ -102,10 +103,10 @@ class SimpleKiosk extends utils.Adapter {
 			native: {},
 		});
 		await this.ensureSettingStates('');
-		await this.setObjectNotExistsAsync('host', {
+		await this.ensureNamedObject('host', {
 			type: 'state',
 			common: {
-				name: 'ioBroker host',
+				name: objectName('host'),
 				type: 'string',
 				role: 'text',
 				read: true,
@@ -114,10 +115,10 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync('apiPort', {
+		await this.ensureNamedObject('apiPort', {
 			type: 'state',
 			common: {
-				name: 'simple-api port',
+				name: objectName('apiPort'),
 				type: 'number',
 				role: 'value',
 				read: true,
@@ -131,10 +132,10 @@ class SimpleKiosk extends utils.Adapter {
 				role: 'value',
 			},
 		});
-		await this.setObjectNotExistsAsync('register', {
+		await this.ensureNamedObject('register', {
 			type: 'state',
 			common: {
-				name: 'Tablet registration',
+				name: objectName('register'),
 				type: 'string',
 				role: 'text',
 				read: true,
@@ -143,10 +144,10 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync('assignments', {
+		await this.ensureNamedObject('assignments', {
 			type: 'state',
 			common: {
-				name: 'Tablet assignments',
+				name: objectName('assignments'),
 				type: 'string',
 				role: 'json',
 				read: true,
@@ -155,12 +156,30 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync('tablets', {
+		await this.ensureNamedObject('tablets', {
 			type: 'folder',
 			common: {
-				name: 'Tablets',
+				name: objectName('tablets'),
 			},
 			native: {},
+		});
+	}
+
+	/**
+	 * Creates an object if it is missing and keeps the translated name up to date.
+	 *
+	 * @param {string} id - Object id
+	 * @param {ioBroker.SettableObject} obj - Object definition
+	 */
+	async ensureNamedObject(id, obj) {
+		await this.setObjectNotExistsAsync(id, obj);
+		if (!obj.common) {
+			return;
+		}
+		await this.extendObjectAsync(id, {
+			common: {
+				name: obj.common.name,
+			},
 		});
 	}
 
@@ -178,10 +197,10 @@ class SimpleKiosk extends utils.Adapter {
 				native: {},
 			});
 		}
-		await this.setObjectNotExistsAsync(`${base}url`, {
+		await this.ensureNamedObject(`${base}url`, {
 			type: 'state',
 			common: {
-				name: 'VIS URL',
+				name: objectName('url'),
 				type: 'string',
 				role: 'url',
 				read: true,
@@ -190,10 +209,10 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync(`${base}screensaverTimeout`, {
+		await this.ensureNamedObject(`${base}screensaverTimeout`, {
 			type: 'state',
 			common: {
-				name: 'Screensaver timeout',
+				name: objectName('screensaverTimeout'),
 				type: 'number',
 				role: 'level',
 				read: true,
@@ -205,10 +224,10 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync(`${base}zoom`, {
+		await this.ensureNamedObject(`${base}zoom`, {
 			type: 'state',
 			common: {
-				name: 'Zoom',
+				name: objectName('zoom'),
 				type: 'number',
 				role: 'level',
 				read: true,
@@ -220,10 +239,10 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync(`${base}hint`, {
+		await this.ensureNamedObject(`${base}hint`, {
 			type: 'state',
 			common: {
-				name: 'Screensaver hint',
+				name: objectName('hint'),
 				type: 'string',
 				role: 'text',
 				read: true,
@@ -232,10 +251,10 @@ class SimpleKiosk extends utils.Adapter {
 			},
 			native: {},
 		});
-		await this.setObjectNotExistsAsync(`${base}hintColor`, {
+		await this.ensureNamedObject(`${base}hintColor`, {
 			type: 'state',
 			common: {
-				name: 'Hint color',
+				name: objectName('hintColor'),
 				type: 'string',
 				role: 'level.color.rgb',
 				read: true,

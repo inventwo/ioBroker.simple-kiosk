@@ -84,7 +84,7 @@
 		},
 		"_tabletsIntro": {
 			"type": "staticText",
-			"text": "Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page, zoom and screensaver settings.",
+			"text": "Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Hall or Garden to create its own start page, zoom and screensaver settings.",
 			"newLine": true,
 			"xs": 12,
 			"sm": 12,

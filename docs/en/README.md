@@ -119,7 +119,7 @@ This is enough if every tablet should show the same VIS page and the same screen
 
 ### Each tablet gets its own settings
 
-1. Enter a name such as `Haus` or `Garten`.
+1. Enter a name such as `Hall` or `Garden`.
 2. Set the VIS URL, timeout, zoom, hint and hint color for that row.
 3. Save the instance settings.
 
@@ -135,8 +135,8 @@ The named tablet reads those values. Other tablets without a name continue to us
 
 Example:
 
-- Tablet in the hallway: name `Haus`, VIS URL of the ground-floor view
-- Tablet in the garden: name `Garten`, VIS URL of the garden view
+- Tablet in the hallway: name `Hall`, VIS URL of the ground-floor view
+- Tablet in the garden: name `Garden`, VIS URL of the garden view
 
 Do not type a Tablet ID yourself. The ID comes from the app. If a tablet is missing, start the app, wait a few seconds and refresh the list.
 

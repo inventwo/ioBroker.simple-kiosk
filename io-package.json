@@ -5,42 +5,42 @@
     "news": {
       "0.1.1": {
         "en": "Fixed the invalid state role of `apiPort`\nAdded documentation links in `common.docs`\nFixed tablet channel deletion so history and other custom settings are kept\nModified the Android app to use English by default and German on German devices",
-        "de": "Ungültige Statusrolle von `ApiPort` behoben\nDokumentationslinks in `common.docs` hinzugefügt\nLöschen von Tablet-Kanälen, Verlauf und andere Einstellungen bleiben erhalten\nAndroid-App auf Englisch und Deutsch auf Deutsch geändert",
-        "ru": "Исправлена неправильная роль состояния `APiPort`\nДобавлены ссылки на документацию в `common.docs`\nИсправлено удаление каналов на планшете, поэтому история и другие пользовательские настройки сохранены\nМодифицировано приложение для Android, чтобы использовать английский язык по умолчанию и немецкий на немецких устройствах",
-        "pt": "Corrigido o papel inválido de `ApiPort`\nAdição de links de documentação em `common.docs`\nExclusão fixa do canal do tablet para manter o histórico e outros ajustes\nModificou o app Android para usar inglês por padrão e alemão em alemão",
-        "nl": "De ongeldige statusrol van `APIport` is opgelost\nDocumentatielinks toegevoegd in `common.docs`\nHet verwijderen van tabletkanalen is opgelost, zodat geschiedenis en andere aangepaste instellingen bewaard blijven\nDe Android-app aangepast om standaard Engels en Duits te gebruiken op Duitse apparaten",
-        "fr": "Le rôle d'état invalide d' « APIPort » a été corrigé\nLiens vers la documentation ajoutés dans « common.docs »\nSuppression des chaînes sur tablette pour conserver l'historique et les réglages\nL'appli Android a été modifiée en anglais par défaut et en allemand",
-        "it": "Risolto il ruolo non valido di `APIPort`\nAggiunti link ai documenti in `common.docs`\nEliminato il canale tablet con cronologia e altre impostazioni personalizzate\nModificato l'app Android in inglese di default e tedesco in tedesco",
-        "es": "Se corrigió el rol estatal no válido de APIPort\nSe han añadido enlaces a la documentación en «common.docs»\nSe ha corregido el borrado del canal del tablet para conservar el historial y otros ajustes\nModificó la aplicación Android para que usara el inglés por defecto y el alemán",
-        "pl": "Naprawiono nieprawidłową rolę stanu `Apiport`\nDodano linki do dokumentacji w `common.docs`\nNaprawiono usunięcie kanału tabletu, dzięki czemu historia i inne ustawienia niestandardowe są przechowywane\nZmodyfikowano aplikację na Androida, aby domyślnie używała angielskiego i niemieckiego na urządzeniach niemieckich",
-        "uk": "Виправлена недійсна роль стану `APIport`\nДодані посилання на документацію в `common.docs`\nВиправлено видалення каналу планшета, тому історія та інші користувацькі налаштування зберігаються\nЗмінено додаток для Android, щоб використовувати англійську мову за замовчуванням та німецьку мову на німецьких пристроях",
-        "zh-cn": "修复了 `apiPort` 的无效状态角色\n在 `common.docs`中添加了文档链接\n修复了平板电脑频道删除问题，因此可以保留历史记录和其他自定义设置\n修改了安卓应用程序，使其默认使用英语，在德国设备上使用德语"
+        "de": "Ungültige Statusrolle von `apiPort` behoben\nDokumentationslinks in `common.docs` hinzugefügt\nLöschen von Tablet-Kanälen korrigiert, damit Verlauf und andere individuelle Einstellungen erhalten bleiben\nAndroid-App verwendet standardmäßig Englisch und auf deutschen Geräten Deutsch",
+        "ru": "Исправлена недопустимая роль состояния `apiPort`\nДобавлены ссылки на документацию в `common.docs`\nИсправлено удаление каналов планшетов, чтобы сохранялись история и другие пользовательские настройки\nПриложение Android по умолчанию использует английский язык, а на немецких устройствах — немецкий",
+        "pt": "Corrigido o papel de estado inválido de `apiPort`\nAdicionadas ligações de documentação em `common.docs`\nCorrigida a eliminação de canais de tablets para manter o histórico e outras definições personalizadas\nA aplicação Android usa inglês por predefinição e alemão em dispositivos alemães",
+        "nl": "Ongeldige statusrol van `apiPort` hersteld\nDocumentatielinks toegevoegd in `common.docs`\nVerwijderen van tabletkanalen hersteld zodat geschiedenis en andere aangepaste instellingen behouden blijven\nAndroid-app gebruikt standaard Engels en Duits op Duitse apparaten",
+        "fr": "Rôle d'état non valide de `apiPort` corrigé\nLiens de documentation ajoutés dans `common.docs`\nSuppression des canaux de tablette corrigée afin de conserver l'historique et les autres réglages personnalisés\nL'application Android utilise l'anglais par défaut et l'allemand sur les appareils allemands",
+        "it": "Ruolo di stato non valido di `apiPort` corretto\nAggiunti i collegamenti alla documentazione in `common.docs`\nEliminazione dei canali tablet corretta per mantenere cronologia e altre impostazioni personalizzate\nL'app Android usa l'inglese per impostazione predefinita e il tedesco sui dispositivi tedeschi",
+        "es": "Corregido el rol de estado no válido de `apiPort`\nAñadidos enlaces de documentación en `common.docs`\nCorregido el borrado de canales de tableta para conservar el historial y otros ajustes personalizados\nLa aplicación Android usa inglés de forma predeterminada y alemán en dispositivos alemanes",
+        "pl": "Naprawiono nieprawidłową rolę stanu `apiPort`\nDodano odnośniki do dokumentacji w `common.docs`\nNaprawiono usuwanie kanałów tabletów, aby zachować historię i inne ustawienia niestandardowe\nAplikacja na Androida domyślnie używa angielskiego, a na niemieckich urządzeniach niemieckiego",
+        "uk": "Виправлено неприпустиму роль стану `apiPort`\nДодано посилання на документацію в `common.docs`\nВиправлено видалення каналів планшетів, щоб зберігалися історія та інші користувацькі налаштування\nДодаток Android типово використовує англійську мову, а на німецьких пристроях — німецьку",
+        "zh-cn": "修复了 `apiPort` 的无效状态角色\n在 `common.docs` 中添加了文档链接\n修复了平板通道删除问题，以保留历史记录和其他自定义设置\nAndroid 应用默认使用英语，在德语设备上使用德语"
       },
       "0.1.0": {
         "en": "First public release",
-        "de": "Erste Veröffentlichung",
-        "ru": "Первый публичный релиз",
-        "pt": "1ª edição pública",
-        "nl": "Eerste publieke publicatie",
-        "fr": "Première sortie publique",
-        "it": "Prima uscita pubblica",
-        "es": "Primer estreno público",
+        "de": "Erste öffentliche Veröffentlichung",
+        "ru": "Первый публичный выпуск",
+        "pt": "Primeiro lançamento público",
+        "nl": "Eerste openbare uitgave",
+        "fr": "Première publication publique",
+        "it": "Prima versione pubblica",
+        "es": "Primera versión pública",
         "pl": "Pierwsze publiczne wydanie",
-        "uk": "Перший публічний реліз",
+        "uk": "Перший публічний випуск",
         "zh-cn": "首次公开发布"
       },
       "0.0.1": {
         "en": "initial release",
         "de": "Erstveröffentlichung",
-        "ru": "Начальная версия",
-        "pt": "lançamento inicial",
+        "ru": "Первоначальный выпуск",
+        "pt": "Lançamento inicial",
         "nl": "Eerste uitgave",
         "fr": "Première version",
         "it": "Versione iniziale",
         "es": "Versión inicial",
         "pl": "Pierwsze wydanie",
-        "uk": "Початкова версія",
-        "zh-cn": "首次出版"
+        "uk": "Початковий випуск",
+        "zh-cn": "首次发布"
       }
     },
     "titleLang": {
@@ -58,16 +58,16 @@
     },
     "desc": {
       "en": "Provides kiosk settings for Android wall tablets that display ioBroker VIS with a clock screensaver",
-      "de": "Bietet Kioskeinstellungen für Android-Wandtabletts, die ioBroker VIS mit einem Uhr-Bildschirmschoner anzeigen",
-      "ru": "Предоставляет настройки киоска для настенных планшетов Android, на которых отображается ioBroker VIS с заставкой часов.",
-      "pt": "Fornece configurações de quiosque para tablets de parede Android que exibem o ioBroker VIS com um protetor de tela de relógio",
-      "nl": "Biedt kioskinstellingen voor Android-wandtablets die ioBroker VIS weergeven met een klokscreensaver",
-      "fr": "Fournit des paramètres de kiosque pour les tablettes murales Android qui affichent ioBroker VIS avec un économiseur d'écran d'horloge",
-      "it": "Fornisce le impostazioni del chiosco per tablet Android a muro che visualizzano ioBroker VIS con un salvaschermo con orologio",
-      "es": "Proporciona configuraciones de quiosco para tabletas de pared Android que muestran ioBroker VIS con un protector de pantalla de reloj",
-      "pl": "Udostępnia ustawienia kiosku dla tabletów ściennych z systemem Android, które wyświetlają ioBroker VIS z wygaszaczem ekranu z zegarem",
-      "uk": "Надає налаштування кіоску для настінних планшетів Android, які відображають ioBroker VIS із заставкою годинника",
-      "zh-cn": "为 Android 壁式平板电脑提供信息亭设置，显示带有时钟屏幕保护程序的 ioBroker VIS"
+      "de": "Bietet Kiosk-Einstellungen für Android-Wandtablets, die ioBroker VIS mit einem Uhr-Screensaver anzeigen",
+      "ru": "Предоставляет настройки киоска для настенных планшетов Android, которые показывают ioBroker VIS с заставкой в виде часов",
+      "pt": "Fornece definições de quiosque para tablets de parede Android que apresentam o ioBroker VIS com um protetor de ecrã com relógio",
+      "nl": "Biedt kioskinstellingen voor Android-wandtablets die ioBroker VIS tonen met een klok als screensaver",
+      "fr": "Fournit les réglages de kiosque pour les tablettes murales Android qui affichent ioBroker VIS avec un économiseur d'écran horloge",
+      "it": "Fornisce le impostazioni kiosk per tablet Android da parete che mostrano ioBroker VIS con uno screensaver con orologio",
+      "es": "Proporciona los ajustes de quiosco para tabletas de pared Android que muestran ioBroker VIS con un salvapantallas de reloj",
+      "pl": "Udostępnia ustawienia kiosku dla ściennych tabletów z Androidem, które wyświetlają ioBroker VIS z wygaszaczem z zegarem",
+      "uk": "Надає налаштування кіоску для настінних планшетів Android, які показують ioBroker VIS із заставкою з годинником",
+      "zh-cn": "为显示 ioBroker VIS 并带有时钟屏保的 Android 壁挂平板提供信息亭设置"
     },
     "authors": [
       "skvarel <skvarel@inventwo.com>"
@@ -131,7 +131,19 @@
       "_id": "info",
       "type": "channel",
       "common": {
-        "name": "Information"
+        "name": {
+          "en": "Information",
+          "de": "Information",
+          "ru": "Информация",
+          "pt": "Informação",
+          "nl": "Informatie",
+          "fr": "Information",
+          "it": "Informazioni",
+          "es": "Información",
+          "pl": "Informacje",
+          "uk": "Інформація",
+          "zh-cn": "信息"
+        }
       },
       "native": {}
     },
@@ -139,7 +151,19 @@
       "_id": "info.connection",
       "type": "state",
       "common": {
-        "name": "Web and simple-api reachable",
+        "name": {
+          "en": "Web and simple-api reachable",
+          "de": "web und simple-api erreichbar",
+          "ru": "web и simple-api доступны",
+          "pt": "web e simple-api acessíveis",
+          "nl": "web en simple-api bereikbaar",
+          "fr": "web et simple-api joignables",
+          "it": "web e simple-api raggiungibili",
+          "es": "web y simple-api accesibles",
+          "pl": "web i simple-api dostępne",
+          "uk": "web і simple-api доступні",
+          "zh-cn": "web 和 simple-api 可达"
+        },
         "type": "boolean",
         "role": "indicator.connected",
         "read": true,
@@ -152,7 +176,19 @@
       "_id": "info.discovered",
       "type": "state",
       "common": {
-        "name": "Discovered tablets",
+        "name": {
+          "en": "Discovered tablets",
+          "de": "Gefundene Tablets",
+          "ru": "Обнаруженные планшеты",
+          "pt": "Tablets detetados",
+          "nl": "Gevonden tablets",
+          "fr": "Tablettes détectées",
+          "it": "Tablet rilevati",
+          "es": "Tabletas detectadas",
+          "pl": "Wykryte tablety",
+          "uk": "Виявлені планшети",
+          "zh-cn": "已发现的平板"
+        },
         "type": "string",
         "role": "json",
         "read": true,
@@ -165,7 +201,19 @@
       "_id": "url",
       "type": "state",
       "common": {
-        "name": "VIS URL",
+        "name": {
+          "en": "VIS URL",
+          "de": "VIS-URL",
+          "ru": "URL VIS",
+          "pt": "URL do VIS",
+          "nl": "VIS-URL",
+          "fr": "URL VIS",
+          "it": "URL VIS",
+          "es": "URL de VIS",
+          "pl": "URL VIS",
+          "uk": "URL VIS",
+          "zh-cn": "VIS 地址"
+        },
         "type": "string",
         "role": "url",
         "read": true,
@@ -178,7 +226,19 @@
       "_id": "screensaverTimeout",
       "type": "state",
       "common": {
-        "name": "Screensaver timeout",
+        "name": {
+          "en": "Screensaver timeout",
+          "de": "Screensaver-Timeout",
+          "ru": "Таймаут заставки",
+          "pt": "Tempo do protetor de ecrã",
+          "nl": "Screensaver-time-out",
+          "fr": "Délai de l'économiseur d'écran",
+          "it": "Timeout screensaver",
+          "es": "Tiempo del salvapantallas",
+          "pl": "Limit czasu wygaszacza",
+          "uk": "Тайм-аут заставки",
+          "zh-cn": "屏保超时"
+        },
         "type": "number",
         "role": "level",
         "read": true,
@@ -194,7 +254,19 @@
       "_id": "zoom",
       "type": "state",
       "common": {
-        "name": "Zoom",
+        "name": {
+          "en": "Zoom",
+          "de": "Zoom",
+          "ru": "Масштаб",
+          "pt": "Zoom",
+          "nl": "Zoom",
+          "fr": "Zoom",
+          "it": "Zoom",
+          "es": "Zoom",
+          "pl": "Powiększenie",
+          "uk": "Масштаб",
+          "zh-cn": "缩放"
+        },
         "type": "number",
         "role": "level",
         "read": true,
@@ -210,7 +282,19 @@
       "_id": "hint",
       "type": "state",
       "common": {
-        "name": "Screensaver hint",
+        "name": {
+          "en": "Screensaver hint",
+          "de": "Hinweis im Screensaver",
+          "ru": "Подсказка на заставке",
+          "pt": "Aviso no protetor de ecrã",
+          "nl": "Screensaver-hint",
+          "fr": "Indication de l'économiseur d'écran",
+          "it": "Suggerimento screensaver",
+          "es": "Aviso del salvapantallas",
+          "pl": "Wskazówka wygaszacza",
+          "uk": "Підказка заставки",
+          "zh-cn": "屏保提示"
+        },
         "type": "string",
         "role": "text",
         "read": true,
@@ -223,7 +307,19 @@
       "_id": "hintColor",
       "type": "state",
       "common": {
-        "name": "Hint color",
+        "name": {
+          "en": "Hint color",
+          "de": "Farbe des Hinweises",
+          "ru": "Цвет подсказки",
+          "pt": "Cor do aviso",
+          "nl": "Hintkleur",
+          "fr": "Couleur de l'indication",
+          "it": "Colore suggerimento",
+          "es": "Color del aviso",
+          "pl": "Kolor wskazówki",
+          "uk": "Колір підказки",
+          "zh-cn": "提示颜色"
+        },
         "type": "string",
         "role": "level.color.rgb",
         "read": true,
@@ -236,7 +332,19 @@
       "_id": "host",
       "type": "state",
       "common": {
-        "name": "ioBroker host",
+        "name": {
+          "en": "ioBroker host",
+          "de": "ioBroker-Host",
+          "ru": "Хост ioBroker",
+          "pt": "Host do ioBroker",
+          "nl": "ioBroker-host",
+          "fr": "Hôte ioBroker",
+          "it": "Host ioBroker",
+          "es": "Host de ioBroker",
+          "pl": "Host ioBroker",
+          "uk": "Хост ioBroker",
+          "zh-cn": "ioBroker 主机"
+        },
         "type": "string",
         "role": "text",
         "read": true,
@@ -249,7 +357,19 @@
       "_id": "apiPort",
       "type": "state",
       "common": {
-        "name": "simple-api port",
+        "name": {
+          "en": "simple-api port",
+          "de": "simple-api-Port",
+          "ru": "Порт simple-api",
+          "pt": "Porta do simple-api",
+          "nl": "simple-api-poort",
+          "fr": "Port simple-api",
+          "it": "Porta simple-api",
+          "es": "Puerto de simple-api",
+          "pl": "Port simple-api",
+          "uk": "Порт simple-api",
+          "zh-cn": "simple-api 端口"
+        },
         "type": "number",
         "role": "value",
         "read": true,
@@ -262,7 +382,19 @@
       "_id": "register",
       "type": "state",
       "common": {
-        "name": "Tablet registration",
+        "name": {
+          "en": "Tablet registration",
+          "de": "Tablet-Anmeldung",
+          "ru": "Регистрация планшета",
+          "pt": "Registo do tablet",
+          "nl": "Tabletregistratie",
+          "fr": "Enregistrement de la tablette",
+          "it": "Registrazione tablet",
+          "es": "Registro de tableta",
+          "pl": "Rejestracja tabletu",
+          "uk": "Реєстрація планшета",
+          "zh-cn": "平板注册"
+        },
         "type": "string",
         "role": "text",
         "read": true,
@@ -275,7 +407,19 @@
       "_id": "assignments",
       "type": "state",
       "common": {
-        "name": "Tablet assignments",
+        "name": {
+          "en": "Tablet assignments",
+          "de": "Tablet-Zuordnungen",
+          "ru": "Назначения планшетов",
+          "pt": "Atribuições dos tablets",
+          "nl": "Tablettoewijzingen",
+          "fr": "Affectations des tablettes",
+          "it": "Assegnazioni tablet",
+          "es": "Asignaciones de tabletas",
+          "pl": "Przypisania tabletów",
+          "uk": "Призначення планшетів",
+          "zh-cn": "平板分配"
+        },
         "type": "string",
         "role": "json",
         "read": true,
@@ -288,7 +432,19 @@
       "_id": "tablets",
       "type": "folder",
       "common": {
-        "name": "Tablets"
+        "name": {
+          "en": "Tablets",
+          "de": "Tablets",
+          "ru": "Планшеты",
+          "pt": "Tablets",
+          "nl": "Tablets",
+          "fr": "Tablettes",
+          "it": "Tablet",
+          "es": "Tabletas",
+          "pl": "Tablety",
+          "uk": "Планшети",
+          "zh-cn": "平板"
+        }
       },
       "native": {}
     }

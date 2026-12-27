@@ -12,7 +12,7 @@
 	"Screensaver hint": "Wskazówka wygaszacza",
 	"Screensaver timeout (seconds)": "Limit czasu wygaszacza (sekundy)",
 	"Tablet ID": "ID tabletu",
-	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page, zoom and screensaver settings.": "Tablety z aplikacją Simple Kiosk pojawiają się tutaj automatycznie. Nadaj nazwę, na przykład Haus lub Garten, aby utworzyć własną stronę startową, powiększenie i wygaszacz.",
+	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Hall or Garden to create its own start page, zoom and screensaver settings.": "Tablety z aplikacją Simple Kiosk pojawiają się tutaj automatycznie. Nadaj nazwę, na przykład Hol lub Ogród, aby utworzyć własną stronę startową, powiększenie i wygaszacz.",
 	"The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.": "Adapter wykrywa URL VIS, host LAN i port simple-api. Pozostaw URL pusty, aby automatycznie użyć vis-2 lub vis. Ustawienia są zapisane w stanach adaptera.",
 	"VIS URL": "URL VIS",
 	"Zoom (%)": "Powiększenie (%)"

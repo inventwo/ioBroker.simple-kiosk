@@ -8,11 +8,11 @@
 	"Name": "Naam",
 	"Optional text below the clock and date.": "Optionele tekst onder de klok en datum.",
 	"Refresh tablet list": "Tabletlijst vernieuwen",
-	"Scales the VIS page on the tablet. 100 is normal size. Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.": "Schaalt de VIS-pagina op de tablet. 100 is een normale maat. Gebruik een kleinere waarde als delen van de pagina zijn afgesneden, of een grotere waarde als alles er te klein uitziet.",
+	"Scales the VIS page on the tablet. 100 is normal size. Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.": "Schaalt de VIS-pagina op de tablet. 100 is de normale grootte. Gebruik een kleinere waarde als delen van de pagina zijn afgesneden, of een grotere waarde als alles er te klein uitziet.",
 	"Screensaver hint": "Screensaver-hint",
 	"Screensaver timeout (seconds)": "Screensaver-time-out (seconden)",
 	"Tablet ID": "Tablet-ID",
-	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page, zoom and screensaver settings.": "Tablets met de Simple Kiosk-app verschijnen hier automatisch. Geef een naam zoals Haus of Garten voor een eigen startpagina, zoom en screensaver.",
+	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Hall or Garden to create its own start page, zoom and screensaver settings.": "Tablets met de Simple Kiosk-app verschijnen hier automatisch. Geef een naam zoals Hal of Tuin voor een eigen startpagina, zoom en screensaver.",
 	"The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.": "De adapter bepaalt de VIS-URL, LAN-host en simple-api-poort. Laat de URL leeg om vis-2 of vis automatisch te gebruiken. De instellingen staan in de adapterstatussen.",
 	"VIS URL": "VIS-URL",
 	"Zoom (%)": "Zoom (%)"

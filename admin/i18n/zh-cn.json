@@ -1,19 +1,19 @@
 {
 	"HEX color for the hint text, for example #FFFFFF or #FF0000.": "提示文本的 HEX 颜色，例如 #FFFFFF 或 #FF0000。",
 	"Hint color": "提示颜色",
-	"Host override": "覆盖主机",
+	"Host override": "手动指定主机",
 	"Idle time without touch before the clock screensaver starts.": "无触摸多久后启动时钟屏保。",
 	"Leave empty to detect vis-2 or vis automatically. Enter a project URL if the tablet should open a specific VIS view.": "留空即可自动检测 vis-2 或 vis。如果平板应打开特定 VIS 视图，请输入项目 URL。",
 	"Leave empty to use the web bind address or the detected LAN IP.": "留空即可使用 web 的绑定地址或检测到的局域网 IP。",
 	"Name": "名称",
 	"Optional text below the clock and date.": "时钟和日期下方的可选文本。",
 	"Refresh tablet list": "刷新平板列表",
-	"Scales the VIS page on the tablet. 100 is normal size. Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.": "在平板电脑上缩放 VIS 页面。 100是正常尺寸。如果页面的部分内容被切掉，则使用较小的值；如果所有内容看起来都太小，则使用较大的值。",
+	"Scales the VIS page on the tablet. 100 is normal size. Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.": "在平板上缩放 VIS 页面。100 是正常尺寸。如果页面部分内容被裁切，请使用较小的值；如果整体显得太小，请使用较大的值。",
 	"Screensaver hint": "屏保提示",
 	"Screensaver timeout (seconds)": "屏保超时（秒）",
 	"Tablet ID": "平板 ID",
-	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page, zoom and screensaver settings.": "安装了 Simple Kiosk 应用的平板会自动出现在这里。为其指定名称（例如 Haus 或 Garten），即可设置单独的起始页、缩放和屏保。",
+	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Hall or Garden to create its own start page, zoom and screensaver settings.": "安装了 Simple Kiosk 应用的平板会自动出现在这里。为其指定名称（例如门厅或花园），即可设置单独的起始页、缩放和屏保。",
 	"The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.": "适配器会检测 VIS URL、局域网主机和 simple-api 端口。将 URL 留空即可自动使用 vis-2 或 vis。设置保存在适配器状态中。",
-	"VIS URL": "VIS URL",
+	"VIS URL": "VIS 地址",
 	"Zoom (%)": "缩放 (%)"
 }

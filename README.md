@@ -51,7 +51,7 @@ VIS and simple-api should be reachable in the local network without login. The t
 - **Zoom**: Scales the VIS page on the tablet (50–200, default 100). Use a smaller value if parts of the page are cut off, or a larger value if everything looks too small.
 - **Screensaver hint**: Optional text below the clock and date.
 - **Hint color**: HEX color for the hint text, default `#FFFFFF`.
-- **Tablets**: Tablets appear automatically after the app connects. Leave the name empty to use the default settings above. A name such as `Haus` or `Garten` creates a separate channel for that tablet, including its own zoom.
+- **Tablets**: Tablets appear automatically after the app connects. Leave the name empty to use the default settings above. A name such as `Hall` or `Garden` creates a separate channel for that tablet, including its own zoom.
 
 ## Android app
 
@@ -114,6 +114,13 @@ If you like our work and would like to support us, we appreciate any donation.
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Modified the English documentation to use the example tablet names Hall and Garden
+- (skvarel) Modified admin texts and translations to use language-appropriate example tablet names
+- (skvarel) Modified the 0.1.1 news translations
+- (skvarel) Translated adapter description, news and object names into all supported languages
+- (skvarel) Improved admin translations
+
 ### 0.1.1 (2026-12-27)
 - (skvarel) Fixed the invalid state role of `apiPort`
 - (skvarel) Added documentation links in `common.docs`

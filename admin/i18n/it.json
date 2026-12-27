@@ -12,8 +12,8 @@
 	"Screensaver hint": "Suggerimento screensaver",
 	"Screensaver timeout (seconds)": "Timeout screensaver (secondi)",
 	"Tablet ID": "ID tablet",
-	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Haus or Garten to create its own start page, zoom and screensaver settings.": "I tablet con l'app Simple Kiosk compaiono qui automaticamente. Assegna un nome come Haus o Garten per creare una pagina iniziale, uno zoom e uno screensaver dedicati.",
-	"The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.": "L'adapter rileva l'URL VIS, l'host LAN e la porta simple-api. Lascia l'URL vuoto per usare automaticamente vis-2 o vis. Le impostazioni sono salvate negli stati dell'adapter.",
+	"Tablets with the Simple Kiosk app appear here automatically. Give a tablet a name such as Hall or Garden to create its own start page, zoom and screensaver settings.": "I tablet con l'app Simple Kiosk compaiono qui automaticamente. Assegna un nome come Hall o Giardino per creare una pagina iniziale, uno zoom e uno screensaver dedicati.",
+	"The adapter detects the VIS URL, LAN host and simple-api port. Leave the URL empty to use vis-2 or vis automatically. Settings are stored in the adapter states.": "L'adattatore rileva l'URL VIS, l'host LAN e la porta simple-api. Lascia l'URL vuoto per usare automaticamente vis-2 o vis. Le impostazioni sono salvate negli stati dell'adattatore.",
 	"VIS URL": "URL VIS",
 	"Zoom (%)": "Zoom (%)"
 }

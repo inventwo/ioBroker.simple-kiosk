@@ -93,10 +93,10 @@ Um die Verbindung später zu ändern, tippe **siebenmal** in die obere linke Eck
 | --- | --- |
 | VIS-URL | Leer lassen, um vis-2 oder vis automatisch zu öffnen. Eine vollständige Adresse eintragen, wenn das Tablet eine bestimmte VIS-Ansicht öffnen soll. |
 | Host überschreiben | Leer lassen, um die erkannte LAN-Adresse zu verwenden. Eine IP eintragen, wenn die automatische Adresse falsch ist. |
-| Screensaver nach Sekunden | Sekunden ohne Berührung, bis die Uhr erscheint. Standard: 120. Erlaubt: 10 bis 3600. |
+| Screensaver-Timeout (Sekunden) | Sekunden ohne Berührung, bis die Uhr erscheint. Standard: 120. Erlaubt: 10 bis 3600. |
 | Zoom | Skaliert die VIS-Seite. Standard: 100. Erlaubt: 50 bis 200. Einen kleineren Wert nehmen, wenn Teile der Seite abgeschnitten sind. Einen größeren Wert nehmen, wenn alles zu klein wirkt. |
 | Hinweis im Screensaver | Optionaler Text unter Uhrzeit und Datum. |
-| Farbe Hinweistext | Farbe dieses Textes, zum Beispiel `#FFFFFF`. |
+| Farbe des Hinweises | Farbe dieses Textes, zum Beispiel `#FFFFFF`. |
 
 Einstellungen speichern. Das Tablet liest sie etwa alle 5 Sekunden.
 
@@ -140,7 +140,7 @@ Beispiel:
 
 Die Tablet-ID nicht selbst eintippen. Die ID kommt von der App. Wenn ein Tablet fehlt, App starten, einige Sekunden warten und die Liste aktualisieren.
 
-Wenn du den Namen löschst und erneut speicherst, verwendet das Tablet wieder die Standardeinstellungen. Hat dieser Tablet-Kanal History oder andere Custom-Einstellungen, behält der Adapter den Kanal und löscht ihn nicht.
+Wenn du den Namen löschst und erneut speicherst, verwendet das Tablet wieder die Standardeinstellungen. Hat dieser Tablet-Kanal Verlauf oder andere individuelle Einstellungen, behält der Adapter den Kanal und löscht ihn nicht.
 
 ## Bedienung im Alltag
 
