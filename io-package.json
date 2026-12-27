@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "simple-kiosk",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "news": {
+      "0.1.1": {
+        "en": "Fixed the invalid state role of `apiPort`\nAdded documentation links in `common.docs`\nFixed tablet channel deletion so history and other custom settings are kept\nModified the Android app to use English by default and German on German devices",
+        "de": "Ungültige Statusrolle von `ApiPort` behoben\nDokumentationslinks in `common.docs` hinzugefügt\nLöschen von Tablet-Kanälen, Verlauf und andere Einstellungen bleiben erhalten\nAndroid-App auf Englisch und Deutsch auf Deutsch geändert",
+        "ru": "Исправлена неправильная роль состояния `APiPort`\nДобавлены ссылки на документацию в `common.docs`\nИсправлено удаление каналов на планшете, поэтому история и другие пользовательские настройки сохранены\nМодифицировано приложение для Android, чтобы использовать английский язык по умолчанию и немецкий на немецких устройствах",
+        "pt": "Corrigido o papel inválido de `ApiPort`\nAdição de links de documentação em `common.docs`\nExclusão fixa do canal do tablet para manter o histórico e outros ajustes\nModificou o app Android para usar inglês por padrão e alemão em alemão",
+        "nl": "De ongeldige statusrol van `APIport` is opgelost\nDocumentatielinks toegevoegd in `common.docs`\nHet verwijderen van tabletkanalen is opgelost, zodat geschiedenis en andere aangepaste instellingen bewaard blijven\nDe Android-app aangepast om standaard Engels en Duits te gebruiken op Duitse apparaten",
+        "fr": "Le rôle d'état invalide d' « APIPort » a été corrigé\nLiens vers la documentation ajoutés dans « common.docs »\nSuppression des chaînes sur tablette pour conserver l'historique et les réglages\nL'appli Android a été modifiée en anglais par défaut et en allemand",
+        "it": "Risolto il ruolo non valido di `APIPort`\nAggiunti link ai documenti in `common.docs`\nEliminato il canale tablet con cronologia e altre impostazioni personalizzate\nModificato l'app Android in inglese di default e tedesco in tedesco",
+        "es": "Se corrigió el rol estatal no válido de APIPort\nSe han añadido enlaces a la documentación en «common.docs»\nSe ha corregido el borrado del canal del tablet para conservar el historial y otros ajustes\nModificó la aplicación Android para que usara el inglés por defecto y el alemán",
+        "pl": "Naprawiono nieprawidłową rolę stanu `Apiport`\nDodano linki do dokumentacji w `common.docs`\nNaprawiono usunięcie kanału tabletu, dzięki czemu historia i inne ustawienia niestandardowe są przechowywane\nZmodyfikowano aplikację na Androida, aby domyślnie używała angielskiego i niemieckiego na urządzeniach niemieckich",
+        "uk": "Виправлена недійсна роль стану `APIport`\nДодані посилання на документацію в `common.docs`\nВиправлено видалення каналу планшета, тому історія та інші користувацькі налаштування зберігаються\nЗмінено додаток для Android, щоб використовувати англійську мову за замовчуванням та німецьку мову на німецьких пристроях",
+        "zh-cn": "修复了 `apiPort` 的无效状态角色\n在 `common.docs`中添加了文档链接\n修复了平板电脑频道删除问题，因此可以保留历史记录和其他自定义设置\n修改了安卓应用程序，使其默认使用英语，在德国设备上使用德语"
+      },
       "0.1.0": {
         "en": "First public release",
         "de": "Erste Veröffentlichung",

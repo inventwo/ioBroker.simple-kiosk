@@ -114,7 +114,7 @@ If you like our work and would like to support us, we appreciate any donation.
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.1.1 (2026-12-27)
 - (skvarel) Fixed the invalid state role of `apiPort`
 - (skvarel) Added documentation links in `common.docs`
 - (skvarel) Fixed tablet channel deletion so history and other custom settings are kept
