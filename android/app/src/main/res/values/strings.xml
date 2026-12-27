@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Simple Kiosk</string>
-    <string name="error_offline">VIS ist gerade nicht erreichbar.\nNeuer Versuch läuft …</string>
-    <string name="error_no_url">Noch keine VIS-Adresse vom ioBroker.\nBitte den Adapter simple-kiosk starten und simple-api prüfen.</string>
-    <string name="setup_title">ioBroker verbinden</string>
-    <string name="setup_help">Einmal die Adresse des ioBroker eintragen. Danach kommen VIS-URL, Screensaver und Hinweise aus den Adapter-Datenpunkten.</string>
-    <string name="setup_host">ioBroker-IP oder Hostname</string>
-    <string name="setup_api_port">Simple-API Port</string>
-    <string name="setup_save">Speichern</string>
-    <string name="setup_host_missing">Bitte die ioBroker-Adresse eintragen.</string>
+    <string name="error_offline">VIS is currently unreachable.\nTrying again …</string>
+    <string name="error_no_url">No VIS address from ioBroker yet.\nPlease start the simple-kiosk adapter and check simple-api.</string>
+    <string name="setup_title">Connect to ioBroker</string>
+    <string name="setup_help">Enter the ioBroker address once. After that, the VIS URL, screensaver and hints come from the adapter data points.</string>
+    <string name="setup_host">ioBroker IP or hostname</string>
+    <string name="setup_api_port">Simple-API port</string>
+    <string name="setup_save">Save</string>
+    <string name="setup_host_missing">Please enter the ioBroker address.</string>
 </resources>

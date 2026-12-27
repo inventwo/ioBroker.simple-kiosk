@@ -140,7 +140,7 @@ Beispiel:
 
 Die Tablet-ID nicht selbst eintippen. Die ID kommt von der App. Wenn ein Tablet fehlt, App starten, einige Sekunden warten und die Liste aktualisieren.
 
-Wenn du den Namen löschst und erneut speicherst, verwendet das Tablet wieder die Standardeinstellungen.
+Wenn du den Namen löschst und erneut speicherst, verwendet das Tablet wieder die Standardeinstellungen. Hat dieser Tablet-Kanal History oder andere Custom-Einstellungen, behält der Adapter den Kanal und löscht ihn nicht.
 
 ## Bedienung im Alltag
 

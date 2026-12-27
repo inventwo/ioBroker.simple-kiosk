@@ -140,7 +140,7 @@ Example:
 
 Do not type a Tablet ID yourself. The ID comes from the app. If a tablet is missing, start the app, wait a few seconds and refresh the list.
 
-If you delete the name and save again, that tablet goes back to the default settings.
+If you delete the name and save again, that tablet goes back to the default settings. If that tablet channel has history or other custom settings, the adapter keeps the channel instead of deleting it.
 
 ## Everyday use
 

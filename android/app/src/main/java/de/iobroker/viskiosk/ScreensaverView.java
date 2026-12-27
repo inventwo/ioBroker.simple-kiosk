@@ -27,8 +27,8 @@ public class ScreensaverView extends FrameLayout {
     private final TextView timeView;
     private final TextView dateView;
     private final TextView hintView;
-    private final SimpleDateFormat timeFormat = new SimpleDateFormat("HH:mm", Locale.GERMANY);
-    private final SimpleDateFormat dateFormat = new SimpleDateFormat("EEEE, d. MMMM yyyy", Locale.GERMANY);
+    private final SimpleDateFormat timeFormat = new SimpleDateFormat("HH:mm", Locale.getDefault());
+    private final SimpleDateFormat dateFormat = new SimpleDateFormat("EEEE, d. MMMM yyyy", Locale.getDefault());
 
     private ValueAnimator driftAnimator;
     private boolean running;

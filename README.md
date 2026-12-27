@@ -114,6 +114,12 @@ If you like our work and would like to support us, we appreciate any donation.
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Fixed the invalid state role of `apiPort`
+- (skvarel) Added documentation links in `common.docs`
+- (skvarel) Fixed tablet channel deletion so history and other custom settings are kept
+- (skvarel) Modified the Android app to use English by default and German on German devices
+
 ### 0.1.0 (2026-12-24)
 - (skvarel) First public release
 

@@ -24,6 +24,7 @@ const {
 	parseDiscoveredTablets,
 	normalizeTabletConfig,
 	mergeTabletConfig,
+	objectsHaveCustomSettings,
 } = require('./lib/kiosk');
 
 class SimpleKiosk extends utils.Adapter {
@@ -44,6 +45,7 @@ class SimpleKiosk extends utils.Adapter {
 		this.refreshing = false;
 		this.discoveredIds = [];
 		this.detectedUrl = '';
+		this.keptCustomTablets = new Set();
 	}
 
 	/**
@@ -117,12 +119,17 @@ class SimpleKiosk extends utils.Adapter {
 			common: {
 				name: 'simple-api port',
 				type: 'number',
-				role: 'value.port',
+				role: 'value',
 				read: true,
 				write: false,
 				def: 8087,
 			},
 			native: {},
+		});
+		await this.extendObjectAsync('apiPort', {
+			common: {
+				role: 'value',
+			},
 		});
 		await this.setObjectNotExistsAsync('register', {
 			type: 'state',
@@ -410,6 +417,16 @@ class SimpleKiosk extends utils.Adapter {
 			}
 			const id = sanitizeDeviceId(shortId.slice('tablets.'.length));
 			if (id && !keep.has(id)) {
+				if (objectsHaveCustomSettings(objects, fullId)) {
+					if (!this.keptCustomTablets.has(id)) {
+						this.log.warn(
+							`Tablet channel tablets.${id} was kept because it has custom settings such as history.`,
+						);
+						this.keptCustomTablets.add(id);
+					}
+					continue;
+				}
+				this.keptCustomTablets.delete(id);
 				await this.delObjectAsync(`tablets.${id}`, { recursive: true });
 			}
 		}
