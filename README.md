@@ -120,7 +120,7 @@ If you like our work and would like to support us, we appreciate any donation.
 - (skvarel) Modified the 0.1.1 news translations
 - (skvarel) Translated adapter description, news and object names into all supported languages
 - (skvarel) Improved admin translations
-- (skvarel) Modified Readme - copyright year
+- (skvarel) Modified copyright year
 
 ### 0.1.1 (2026-12-27)
 - (skvarel) Fixed the invalid state role of `apiPort`
