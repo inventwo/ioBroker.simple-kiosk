@@ -1,6 +1,6 @@
 {
   "name": "iobroker.simple-kiosk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Provides kiosk settings for Android wall tablets that display ioBroker VIS with a clock screensaver",
   "author": {
     "name": "skvarel",

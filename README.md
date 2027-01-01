@@ -114,7 +114,7 @@ If you like our work and would like to support us, we appreciate any donation.
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.1.2 (2027-01-01)
 - (skvarel) Modified the English documentation to use the example tablet names Hall and Garden
 - (skvarel) Modified admin texts and translations to use language-appropriate example tablet names
 - (skvarel) Modified the 0.1.1 news translations
